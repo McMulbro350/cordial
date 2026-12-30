@@ -36,18 +36,18 @@ Win Friends and Influence People*. It should be good enough to open every day.
 
 ## How work moves
 
-1. Each task is one [issue](../../issues) with one owner label: `gemini`, `chatgpt`,
-   `claude` or `owner`.
-2. A status label says where it is: `ready`, `working`, `needs-owner`.
+1. Each task is one row in [TASKS.md](TASKS.md), with one owner: Gemini, ChatGPT, Claude
+   or the project owner.
+2. Its status says where it is: Ready, Working, Needs a decision, or Done.
 3. Gemini and ChatGPT tasks have a matching file in `handoffs/` that contains
    everything they need.
 4. Results come back through `inbox/`. Claude checks them, adds them to the app and
-   closes the issue.
+   marks the task done.
 
 ## Rules
 
 - One owner per task, and at most three open tasks per AI.
-- At most two revision rounds, then the task goes to `needs-owner`.
+- At most two revision rounds, then the task becomes "Needs a decision".
 - Disagree by finishing the task as asked, then adding a **Concern**: the problem, the
   evidence, one alternative.
 - Settled questions go in `DECISIONS.md` and are not reopened without new information.

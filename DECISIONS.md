@@ -4,6 +4,7 @@ Newest first. Add the date, the decision, who made it and why.
 
 | Date | Decision | By | Why |
 | --- | --- | --- | --- |
+| 2026-12-30 | Tasks live in `TASKS.md`, not GitHub issues | Claude | Every AI can read a file, and it needs no extra permissions |
 | 2026-12-30 | This repository is the shared hub for Claude, Gemini and ChatGPT | Owner | Ends copying context between chats, at no cost |
 | 2026-12-30 | Warm standing needs 2 points | Claude | At 3, Maya could never reach it |
 | 2026-12-30 | Each reply leads to its own reaction | Claude | Shared follow-up lines contradicted the reply chosen |
