@@ -1,0 +1,60 @@
+{
+  "id": "act4-02-julian",
+  "act": 4,
+  "order": 2,
+  "title": "The Brass Key Finale",
+  "guest": "julian",
+  "backdrop": "lobby",
+  "time": "11:30 AM",
+  "minutes": 2,
+  "principle": "feel-important",
+  "openingExpression": "neutral",
+  "start": "intro",
+  "nodes": {
+    "intro": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "neutral",
+      "text": "Checkout time. Before you ask—yes, I'm the travel writer from The Meridian Review. And I saw how you treated everyone, not just me.",
+      "next": "intro-choice"
+    },
+    "intro-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Every guest deserves a warm welcome, critic or not. Thank you for really seeing our team, Julian.",
+          "moodDelta": 1,
+          "next": "intro-reply-1"
+        }
+      ]
+    },
+    "intro-reply-1": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "warm",
+      "text": "That's the story I'm writing. See you next spring.",
+      "next": "beat2-choice"
+    },
+    "beat2-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Take care, Julian—safe travels home!",
+          "moodDelta": 1,
+          "next": "beat2-reply-1"
+        }
+      ]
+    },
+    "beat2-reply-1": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "warm",
+      "text": "You too.",
+      "next": "end"
+    },
+    "end": {
+      "type": "end"
+    }
+  },
+  "takeaway": "You didn't just save The Grand Cordial—you earned your Brass Key. Keep checking in."
+}

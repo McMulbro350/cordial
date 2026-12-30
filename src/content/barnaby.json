@@ -1,0 +1,7 @@
+{
+  "handbook": "Pick up\nwhere you\nleft off.",
+  "guests": "You have\na guest\nwaiting.",
+  "missions": "Now try it\non real\npeople.",
+  "correct": ["Nicely put.", "Just so."],
+  "incorrect": ["Not quite.", "Close. Have another look."]
+}

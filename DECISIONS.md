@@ -1,0 +1,14 @@
+# Decisions
+
+Newest first. Add the date, the decision, who made it and why.
+
+| Date | Decision | By | Why |
+| --- | --- | --- | --- |
+| 2026-12-30 | This repository is the shared hub for Claude, Gemini and ChatGPT | Owner | Ends copying context between chats, at no cost |
+| 2026-12-30 | Warm standing needs 2 points | Claude | At 3, Maya could never reach it |
+| 2026-12-30 | Each reply leads to its own reaction | Claude | Shared follow-up lines contradicted the reply chosen |
+| 2026-12-30 | Guests rest between blinks instead of looping nonstop | Claude | Keeps the movement understated |
+| 2026-12-30 | Concept sheets are reference only | Owner | They were never meant as finished art |
+| 2026-12-30 | Felt and paperback visual direction | Owner | Replaced the earlier flat and print looks |
+| 2026-12-29 | "Begin with praise" belongs to Leo | Owner | It was the only principle without a guest |
+| 2026-12-29 | Check-Ins are a daily streak that resets | Owner | Encourages coming back each day |

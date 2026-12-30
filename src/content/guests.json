@@ -1,0 +1,90 @@
+[
+  {
+    "id": "arthur",
+    "name": "Arthur Pendelton",
+    "role": "The fussy regular",
+    "location": "Room 214",
+    "startingMood": -1,
+    "principles": [
+      "dont-criticize",
+      "good-listener",
+      "respect-opinions",
+      "let-them-talk",
+      "sympathize",
+      "smile",
+      "remember-names"
+    ],
+    "notes": "Has stayed at The Grand Cordial every spring for 22 years. Notices every detail, secretly nostalgic and lonely."
+  },
+  {
+    "id": "evelyn",
+    "name": "Evelyn Vance",
+    "role": "The stressed executive",
+    "location": "Suite 402",
+    "startingMood": -1,
+    "principles": [
+      "eager-want",
+      "feel-important",
+      "avoid-arguments",
+      "begin-friendly",
+      "yes-yes",
+      "their-view",
+      "smile",
+      "remember-names"
+    ],
+    "notes": "Sharp, rushed, in town for a make-or-break pitch. Responds to calm framing and respect for her time."
+  },
+  {
+    "id": "maya",
+    "name": "Maya Lin",
+    "role": "The overwhelmed event planner",
+    "location": "Ballroom",
+    "startingMood": 0,
+    "principles": [
+      "admit-mistakes",
+      "their-idea",
+      "dramatize",
+      "ask-dont-order",
+      "save-face",
+      "happy-to-act",
+      "smile",
+      "remember-names"
+    ],
+    "notes": "Running a last-minute rehearsal dinner after her original venue flooded. Terrified of letting people down."
+  },
+  {
+    "id": "julian",
+    "name": "Julian Brooks",
+    "role": "The skeptical travel writer",
+    "location": "Room 308",
+    "startingMood": -1,
+    "principles": [
+      "genuine-interest",
+      "their-interests",
+      "nobler-motives",
+      "challenge",
+      "smile",
+      "remember-names"
+    ],
+    "notes": "Quiet, observant, carries a leather notebook. Looks like the obvious suspect for the mystery critic."
+  },
+  {
+    "id": "leo",
+    "name": "Leo",
+    "role": "The nervous rookie",
+    "location": "Kitchen",
+    "startingMood": 0,
+    "principles": [
+      "honest-appreciation",
+      "begin-with-praise",
+      "indirect-mistakes",
+      "own-mistakes-first",
+      "praise-improvement",
+      "fine-reputation",
+      "easy-to-fix",
+      "smile",
+      "remember-names"
+    ],
+    "notes": "New staffer behind the scenes who drops trays and panics easily. Flourishes with specific praise and calm coaching."
+  }
+]

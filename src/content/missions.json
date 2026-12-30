@@ -1,0 +1,65 @@
+[
+  {
+    "id": "mission-use-a-name",
+    "cadence": "daily",
+    "principle": "remember-names",
+    "title": "Say a name twice",
+    "detail": "Use someone's name naturally twice in one conversation today."
+  },
+  {
+    "id": "mission-open-question",
+    "cadence": "daily",
+    "principle": "good-listener",
+    "title": "Ask before advising",
+    "detail": "Ask one open-ended follow-up question before sharing your own opinion."
+  },
+  {
+    "id": "mission-spot-one-real-effort",
+    "cadence": "daily",
+    "principle": "honest-appreciation",
+    "title": "Spot one real effort",
+    "detail": "Give one specific, honest compliment about something someone actually did well."
+  },
+  {
+    "id": "mission-pause-the-complaint",
+    "cadence": "daily",
+    "principle": "dont-criticize",
+    "title": "Pause the complaint",
+    "detail": "Catch one minor complaint today and replace it with curiosity or empathy."
+  },
+  {
+    "id": "mission-warm-arrival",
+    "cadence": "daily",
+    "principle": "smile",
+    "title": "Warm arrival",
+    "detail": "Greet the first person you talk to today with a genuine smile before speaking."
+  },
+  {
+    "id": "mission-swap-but-for-and",
+    "cadence": "daily",
+    "principle": "indirect-mistakes",
+    "title": "Swap 'but' for 'and'",
+    "detail": "Give one piece of feedback using 'and' instead of 'but'."
+  },
+  {
+    "id": "mission-fast-ownership",
+    "cadence": "weekly",
+    "principle": "admit-mistakes",
+    "title": "Fast ownership",
+    "detail": "The next time you make a small slip-up, admit it quickly without a single excuse."
+  },
+  {
+    "id": "mission-follow-their-spark",
+    "cadence": "weekly",
+    "principle": "their-interests",
+    "title": "Follow their spark",
+    "detail": "Start a 5-minute chat entirely about the other person's favorite hobby or project."
+  },
+  {
+    "id": "mission-protect-someone-s-dignity",
+    "cadence": "weekly",
+    "principle": "save-face",
+    "title": "Protect someone's dignity",
+    "detail": "Help someone fix a minor mistake quietly without pointing it out in front of others."
+  }
+]

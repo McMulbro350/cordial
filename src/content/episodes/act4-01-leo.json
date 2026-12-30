@@ -1,0 +1,72 @@
+{
+  "id": "act4-01-leo",
+  "act": 4,
+  "order": 1,
+  "title": "Brunch tags",
+  "guest": "leo",
+  "backdrop": "kitchen",
+  "time": "9:20 AM",
+  "minutes": 2,
+  "principle": "begin-with-praise",
+  "openingExpression": "neutral",
+  "start": "intro",
+  "nodes": {
+    "intro": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "neutral",
+      "text": "Oh no—I plated the farewell brunch and forgot the gluten-free tags!",
+      "next": "intro-choice"
+    },
+    "intro-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "The table layout looks super sharp, Leo! And adding the little cards is a two-minute tweak—let's knock it out together.",
+          "moodDelta": 1,
+          "next": "intro-reply-1"
+        },
+        {
+          "text": "You really need to stop forgetting steps.",
+          "moodDelta": -1,
+          "next": "intro-reply-2"
+        }
+      ]
+    },
+    "intro-reply-1": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "warm",
+      "text": "Okay, I can handle that. Thanks for catching it nicely.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-2": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "annoyed",
+      "text": "Sorry...",
+      "next": "beat2-choice"
+    },
+    "beat2-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "I trust your eye on the pass—you've got this brunch humming.",
+          "moodDelta": 1,
+          "next": "beat2-reply-1"
+        }
+      ]
+    },
+    "beat2-reply-1": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "warm",
+      "text": "Watch me nail it.",
+      "next": "end"
+    },
+    "end": {
+      "type": "end"
+    }
+  },
+  "takeaway": "Praise first, tiny fix second, and watch a rookie step up like a pro."
+}

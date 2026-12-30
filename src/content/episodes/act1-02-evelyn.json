@@ -1,0 +1,96 @@
+{
+  "id": "act1-02-evelyn",
+  "act": 1,
+  "order": 2,
+  "title": "Street noise",
+  "guest": "evelyn",
+  "backdrop": "lobby",
+  "time": "4:40 PM",
+  "minutes": 2,
+  "principle": "eager-want",
+  "openingExpression": "annoyed",
+  "start": "intro",
+  "nodes": {
+    "intro": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "annoyed",
+      "text": "I have a pitch call in forty minutes and there's a brass band warming up under Suite 402.",
+      "next": "intro-choice"
+    },
+    "intro-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "I can move you to a courtyard suite—dead quiet and a wide corner desk for your slides.",
+          "moodDelta": 1,
+          "next": "intro-reply-1"
+        },
+        {
+          "text": "We really need 402 cleared anyway.",
+          "moodDelta": -1,
+          "next": "intro-reply-2"
+        },
+        {
+          "text": "Our policy allows one swap per stay.",
+          "moodDelta": 0,
+          "next": "intro-reply-3"
+        }
+      ]
+    },
+    "intro-reply-1": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "warm",
+      "text": "Dead quiet? Show me the key.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-2": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "annoyed",
+      "text": "I don't care about your schedule.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-3": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "neutral",
+      "text": "Fine. Just make it fast.",
+      "next": "beat2-choice"
+    },
+    "beat2-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Want me to bring your luggage straight up while you dial in?",
+          "moodDelta": 1,
+          "next": "beat2-reply-1"
+        },
+        {
+          "text": "The elevator is right over there.",
+          "moodDelta": 0,
+          "next": "beat2-reply-2"
+        }
+      ]
+    },
+    "beat2-reply-1": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "warm",
+      "text": "You just saved my afternoon.",
+      "next": "end"
+    },
+    "beat2-reply-2": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "neutral",
+      "text": "Got it.",
+      "next": "end"
+    },
+    "end": {
+      "type": "end"
+    }
+  },
+  "takeaway": "Speak to what she wants—quiet and focus—and the yes comes easy."
+}

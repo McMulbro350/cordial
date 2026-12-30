@@ -1,0 +1,14 @@
+{
+  "parts": [
+    { "number": 1, "title": "Handling people" },
+    { "number": 2, "title": "Being liked" },
+    { "number": 3, "title": "Winning people over" },
+    { "number": 4, "title": "Leading well" }
+  ],
+  "acts": [
+    { "number": 1, "title": "Friday check-in" },
+    { "number": 2, "title": "Saturday morning" },
+    { "number": 3, "title": "Saturday afternoon" },
+    { "number": 4, "title": "Sunday checkout" }
+  ]
+}

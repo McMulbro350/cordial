@@ -1,0 +1,79 @@
+{
+  "id": "act2-01-arthur",
+  "act": 2,
+  "order": 1,
+  "title": "Pastries of 2004",
+  "guest": "arthur",
+  "backdrop": "breakfast",
+  "time": "8:10 AM",
+  "minutes": 2,
+  "principle": "good-listener",
+  "openingExpression": "neutral",
+  "start": "intro",
+  "nodes": {
+    "intro": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "neutral",
+      "text": "These croissants are fine, I suppose. Not like the little almond ones they baked here in 2004.",
+      "next": "intro-choice"
+    },
+    "intro-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Tell me about those morning breakfasts back then, Arthur.",
+          "moodDelta": 1,
+          "next": "intro-reply-1"
+        },
+        {
+          "text": "Our new bakery is rated four stars online.",
+          "moodDelta": -1,
+          "next": "intro-reply-2"
+        }
+      ]
+    },
+    "intro-reply-1": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "warm",
+      "text": "My late wife and I used to grab the corner table before anyone else woke up.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-2": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "annoyed",
+      "text": "Stars aren't almond croissants.",
+      "next": "beat2"
+    },
+    "beat2": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "neutral",
+      "text": "My late wife and I used to grab the corner table before anyone else woke up.",
+      "next": "beat2-choice"
+    },
+    "beat2-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "That sounds like a wonderful tradition. I'd love to save you that corner table tomorrow.",
+          "moodDelta": 1,
+          "next": "beat2-reply-1"
+        }
+      ]
+    },
+    "beat2-reply-1": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "warm",
+      "text": "I'd... really appreciate that.",
+      "next": "end"
+    },
+    "end": {
+      "type": "end"
+    }
+  },
+  "takeaway": "When you listen past the complaint, you hear the memory."
+}

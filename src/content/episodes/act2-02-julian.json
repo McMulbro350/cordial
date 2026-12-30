@@ -1,0 +1,72 @@
+{
+  "id": "act2-02-julian",
+  "act": 2,
+  "order": 2,
+  "title": "The leather notebook",
+  "guest": "julian",
+  "backdrop": "breakfast",
+  "time": "8:45 AM",
+  "minutes": 2,
+  "principle": "genuine-interest",
+  "openingExpression": "neutral",
+  "start": "intro",
+  "nodes": {
+    "intro": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "neutral",
+      "text": "Morning. Just taking a few notes on the tilework before the rush.",
+      "next": "intro-choice"
+    },
+    "intro-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "I noticed your notebook—what kind of details catch your eye first in an old hotel?",
+          "moodDelta": 1,
+          "next": "intro-reply-1"
+        },
+        {
+          "text": "Are you the mystery critic everyone's whispering about?",
+          "moodDelta": -1,
+          "next": "intro-reply-2"
+        }
+      ]
+    },
+    "intro-reply-1": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "warm",
+      "text": "Ha, usually the things people forget to polish. The brass rails tell the truth.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-2": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "annoyed",
+      "text": "Bit direct for breakfast, isn't it?",
+      "next": "beat2-choice"
+    },
+    "beat2-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "There's a tiny 1940s diner two blocks east with original booths if you're hunting local gems.",
+          "moodDelta": 1,
+          "next": "beat2-reply-1"
+        }
+      ]
+    },
+    "beat2-reply-1": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "warm",
+      "text": "Now that's a tip worth writing down.",
+      "next": "end"
+    },
+    "end": {
+      "type": "end"
+    }
+  },
+  "takeaway": "Curious beats clever every single morning."
+}

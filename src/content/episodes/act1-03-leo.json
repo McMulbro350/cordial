@@ -1,0 +1,96 @@
+{
+  "id": "act1-03-leo",
+  "act": 1,
+  "order": 3,
+  "title": "Spilled coffee",
+  "guest": "leo",
+  "backdrop": "lobby",
+  "time": "5:05 PM",
+  "minutes": 2,
+  "principle": "honest-appreciation",
+  "openingExpression": "neutral",
+  "start": "intro",
+  "nodes": {
+    "intro": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "neutral",
+      "text": "I'm so sorry! The tray tilted and—I grabbed towels right away, please don't tell the manager!",
+      "next": "intro-choice"
+    },
+    "intro-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "You moved fast and kept the floor safe, Leo. That instinct matters.",
+          "moodDelta": 1,
+          "next": "intro-reply-1"
+        },
+        {
+          "text": "You have to be more careful around guests.",
+          "moodDelta": -1,
+          "next": "intro-reply-2"
+        },
+        {
+          "text": "Let's just mop it up quickly.",
+          "moodDelta": 0,
+          "next": "intro-reply-3"
+        }
+      ]
+    },
+    "intro-reply-1": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "warm",
+      "text": "Really? I thought I ruined Friday.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-2": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "annoyed",
+      "text": "Yes... sorry.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-3": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "neutral",
+      "text": "Okay, grabbing the mop.",
+      "next": "beat2-choice"
+    },
+    "beat2-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Grab the sign, I'll hold the corner. Easy fix.",
+          "moodDelta": 1,
+          "next": "beat2-reply-1"
+        },
+        {
+          "text": "Don't drop the next pot.",
+          "moodDelta": -1,
+          "next": "beat2-reply-2"
+        }
+      ]
+    },
+    "beat2-reply-1": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "warm",
+      "text": "Thanks! I've got it steady.",
+      "next": "end"
+    },
+    "beat2-reply-2": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "annoyed",
+      "text": "I won't...",
+      "next": "end"
+    },
+    "end": {
+      "type": "end"
+    }
+  },
+  "takeaway": "Honest appreciation keeps a rookie steady on his feet."
+}

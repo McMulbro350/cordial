@@ -1,0 +1,850 @@
+[
+  {
+    "id": "lesson-dont-criticize",
+    "principle": "dont-criticize",
+    "title": "Don't criticize, condemn, or complain",
+    "summary": {
+      "lead": "Criticism puts people on the defensive and makes them strive to justify themselves.",
+      "points": [
+        "Understanding what drives someone's frustration lowers the temperature far faster than pointing fingers."
+      ]
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "A guest snaps that their room isn't ready yet. Which reply avoids criticism?",
+        "options": [
+          {
+            "text": "Housekeeping is always slow on Fridays—nothing I can do.",
+            "feedback": "Blaming the team sounds like complaining and erodes trust."
+          },
+          {
+            "text": "You arrived earlier than the check-in time listed on your email.",
+            "feedback": "Correcting them puts them on the defensive immediately."
+          },
+          {
+            "text": "I can hear how tired you are from traveling. Let me get you settled with coffee while I check on Room 214 right now.",
+            "correct": true,
+            "feedback": "Zero blame, pure empathy and forward motion."
+          }
+        ]
+      }
+    ],
+    "signOff": "Blame is a terrible bellhop—it always drops the luggage."
+  },
+  {
+    "id": "lesson-honest-appreciation",
+    "principle": "honest-appreciation",
+    "title": "Give honest and sincere appreciation",
+    "summary": {
+      "lead": "Flattery is cheap and obvious; honest appreciation notices real effort and names it specifically.",
+      "points": [
+        "People crave feeling genuinely seen for what they do well."
+      ]
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Leo just spilled coffee but immediately grabbed towels and blocked off the wet floor. What do you say?",
+        "options": [
+          {
+            "text": "Don't worry, you're the best worker here!",
+            "feedback": "Too generic—it sounds like empty flattery."
+          },
+          {
+            "text": "You reacted fast and kept guests from slipping. Thank you for jumping right on it.",
+            "correct": true,
+            "feedback": "Specific, honest, and reinforces the exact good instinct."
+          },
+          {
+            "text": "Try not to hold the tray like that next time.",
+            "feedback": "Leading with a correction misses the moment to build confidence."
+          }
+        ]
+      }
+    ],
+    "signOff": "A true compliment lands like a brass key—solid, specific, and unmistakable."
+  },
+  {
+    "id": "lesson-eager-want",
+    "principle": "eager-want",
+    "title": "Arouse in the other person an eager want",
+    "summary": {
+      "lead": "People are moved by what they want, not by what you want.",
+      "points": [
+        "Frame every request or solution around the benefit that matters most to them."
+      ]
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Evelyn refuses to move from a noisy street-facing room during her prep call. How do you frame the upgrade?",
+        "options": [
+          {
+            "text": "We really need to clear Room 402 for a maintenance inspection.",
+            "feedback": "That focuses entirely on the hotel's need, not hers."
+          },
+          {
+            "text": "The courtyard suite is completely silent and has a wide corner desk for your pitch deck.",
+            "correct": true,
+            "feedback": "Directly connects the move to what she desperately wants: quiet and focus."
+          },
+          {
+            "text": "It's policy to offer a swap when guests complain.",
+            "feedback": "Policy doesn't spark an eager want."
+          }
+        ]
+      }
+    ],
+    "signOff": "Talk about the view from their window, not the polish on our hallway."
+  },
+  {
+    "id": "lesson-genuine-interest",
+    "principle": "genuine-interest",
+    "title": "Become genuinely interested in other people",
+    "summary": {
+      "lead": "You can make more friends in two months by becoming interested in other people than in two years by trying to get other people interested in you.",
+      "points": []
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Julian is sketching in a leather notebook at breakfast. How do you start the chat?",
+        "options": [
+          {
+            "text": "Have you heard about our hotel's historic chandelier? Let me tell you its story.",
+            "feedback": "Leads with what you want to talk about, not him."
+          },
+          {
+            "text": "That's a great notebook—what caught your eye in the neighborhood today?",
+            "correct": true,
+            "feedback": "Shows real curiosity about his perspective."
+          }
+        ]
+      }
+    ],
+    "signOff": "Curiosity opens doors no master key can."
+  },
+  {
+    "id": "lesson-smile",
+    "principle": "smile",
+    "title": "Smile",
+    "summary": {
+      "lead": "A genuine smile signals warmth and safety before you say a single word.",
+      "points": [
+        "It costs nothing and softens even the tensest check-in."
+      ]
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Before delivering slightly delayed news to a rushing guest, what sets the tone best?",
+        "options": [
+          {
+            "text": "Keep a stiff, overly serious poker face so you look professional.",
+            "feedback": "Can feel cold or alarming."
+          },
+          {
+            "text": "Offer a calm, genuine smile and open posture as you greet them.",
+            "correct": true,
+            "feedback": "Immediately lowers friction and communicates you're on their side."
+          }
+        ]
+      }
+    ],
+    "signOff": "A bellhop's best uniform button is a real grin."
+  },
+  {
+    "id": "lesson-remember-names",
+    "principle": "remember-names",
+    "title": "Remember that a person's name is the sweetest sound",
+    "summary": {
+      "lead": "A person's name is the most personal, important sound in any language.",
+      "points": [
+        "Using it naturally shows respect and attention."
+      ]
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Maya walks past the lobby two hours after check-in. Which greeting lands warmest?",
+        "options": [
+          {
+            "text": "Hey there, event lady! How's the setup?",
+            "feedback": "Impersonal and slightly dismissive."
+          },
+          {
+            "text": "Afternoon, Maya! How are those centerpieces coming along?",
+            "correct": true,
+            "feedback": "Uses her name naturally plus a detail she cares about."
+          }
+        ]
+      }
+    ],
+    "signOff": "Memorize names like room numbers—never mix up 214 and 308."
+  },
+  {
+    "id": "lesson-good-listener",
+    "principle": "good-listener",
+    "title": "Be a good listener. Encourage others to talk about themselves",
+    "summary": {
+      "lead": "Most people don't need brilliant advice—they need someone who listens without interrupting or rushing to finish their sentence.",
+      "points": []
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Arthur starts reminiscing about how the lobby used to smell in 2004. What do you do?",
+        "options": [
+          {
+            "text": "Change the subject to tomorrow's weather forecast.",
+            "feedback": "Cuts him off when he's sharing something meaningful."
+          },
+          {
+            "text": "Lean in and ask what made those early trips so memorable.",
+            "correct": true,
+            "feedback": "Invites him to keep sharing and makes him feel heard."
+          }
+        ]
+      }
+    ],
+    "signOff": "Two ears, one mouth. Keep the ratio in order."
+  },
+  {
+    "id": "lesson-their-interests",
+    "principle": "their-interests",
+    "title": "Talk in terms of the other person's interests",
+    "summary": {
+      "lead": "The royal road to a person's heart is to talk about the things they treasure most.",
+      "points": []
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "You notice Julian loves vintage diner architecture. What's the best conversational bridge?",
+        "options": [
+          {
+            "text": "Mention the 1940s stainless-steel diner two blocks east that locals still swear by.",
+            "correct": true,
+            "feedback": "Directly tailored to what lights him up."
+          },
+          {
+            "text": "Talk about how hard it is to manage hotel budgets.",
+            "feedback": "Not his interest at all."
+          }
+        ]
+      }
+    ],
+    "signOff": "Serve their favorite subject warm, not your own."
+  },
+  {
+    "id": "lesson-feel-important",
+    "principle": "feel-important",
+    "title": "Make the other person feel important—and do it sincerely",
+    "summary": {
+      "lead": "Every person you meet feels superior to you in some way.",
+      "points": [
+        "Acknowledge their real craft or care sincerely."
+      ]
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Evelyn finally finishes her grueling pitch prep. What feels most sincere?",
+        "options": [
+          {
+            "text": "You're so smart, you're obviously going to be famous!",
+            "feedback": "Over-the-top and feels fake."
+          },
+          {
+            "text": "The level of care you put into getting every slide right is impressive, Evelyn.",
+            "correct": true,
+            "feedback": "Grounded, respectful, and sincere."
+          }
+        ]
+      }
+    ],
+    "signOff": "Treat every guest like the keynote speaker, even at 7 AM."
+  },
+  {
+    "id": "lesson-avoid-arguments",
+    "principle": "avoid-arguments",
+    "title": "The only way to get the best of an argument is to avoid it",
+    "summary": {
+      "lead": "Even when you win an argument with logic, you usually lose the person's goodwill.",
+      "points": [
+        "Sidestep the clash and look for shared ground."
+      ]
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Evelyn insists she booked a 10 AM checkout, though the screen says 11 AM. Do you argue?",
+        "options": [
+          {
+            "text": "Actually, I'm looking right at the system and you're mistaken.",
+            "feedback": "Turns a simple check into a pointless battle."
+          },
+          {
+            "text": "Let's make sure you have the exact checkout time that works for your flight—11 AM is all yours if you'd like it.",
+            "correct": true,
+            "feedback": "Avoids the argument completely and keeps things warm."
+          }
+        ]
+      }
+    ],
+    "signOff": "Nobody leaves a lobby argument feeling well-rested."
+  },
+  {
+    "id": "lesson-respect-opinions",
+    "principle": "respect-opinions",
+    "title": "Show respect for the other person's opinions. Never say 'you're wrong'",
+    "summary": {
+      "lead": "Telling someone they're wrong is a direct blow to their pride.",
+      "points": [
+        "Stay open and diplomatic instead."
+      ]
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Arthur claims the founder built the staircase in 1922 (it was 1929). What do you say?",
+        "options": [
+          {
+            "text": "You're wrong, the plaque says 1929.",
+            "feedback": "Blunt and needlessly embarrassing."
+          },
+          {
+            "text": "You know the history better than most! I always thought the plaque said 1929—let's take a peek together sometime.",
+            "correct": true,
+            "feedback": "Respectful, warm, and face-saving."
+          }
+        ]
+      }
+    ],
+    "signOff": "Try 'I see it a little differently'—it leaves the velvet rope intact."
+  },
+  {
+    "id": "lesson-admit-mistakes",
+    "principle": "admit-mistakes",
+    "title": "If you are wrong, admit it quickly and emphatically",
+    "summary": {
+      "lead": "Owning your mistake before anyone else can disarms anger and earns instant respect.",
+      "points": []
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "You forgot to log Maya's extra towel request. How do you respond?",
+        "options": [
+          {
+            "text": "It must have gotten lost between shifts.",
+            "feedback": "Dodges responsibility."
+          },
+          {
+            "text": "That's completely on me, Maya—I forgot to log it earlier. I'm heading up with fresh towels right now.",
+            "correct": true,
+            "feedback": "Fast, emphatic ownership plus immediate action."
+          }
+        ]
+      }
+    ],
+    "signOff": "A swift apology shines brighter than a slow excuse."
+  },
+  {
+    "id": "lesson-begin-friendly",
+    "principle": "begin-friendly",
+    "title": "Begin in a friendly way",
+    "summary": {
+      "lead": "A drop of honey catches more flies than a gallon of gall.",
+      "points": [
+        "Start tough conversations with genuine warmth."
+      ]
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "You need to ask Evelyn to wrap up her call in the lobby lounge before a group arrives.",
+        "options": [
+          {
+            "text": "You can't stay on the phone here, a party starts in five.",
+            "feedback": "Starts harsh and invites pushback."
+          },
+          {
+            "text": "Hope your call is going smoothly, Evelyn—I reserved a quiet booth around the corner so the upcoming dinner group won't interrupt you.",
+            "correct": true,
+            "feedback": "Friendly opener that respects her focus."
+          }
+        ]
+      }
+    ],
+    "signOff": "Open with warmth; the hard news travels easier afterward."
+  },
+  {
+    "id": "lesson-yes-yes",
+    "principle": "yes-yes",
+    "title": "Get the other person saying 'yes, yes' immediately",
+    "summary": {
+      "lead": "Begin by emphasizing the things you already agree on so momentum moves forward instead of backward.",
+      "points": []
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Maya and Evelyn both want the lobby quiet or smooth tonight. Which opener builds early 'yes' momentum?",
+        "options": [
+          {
+            "text": "You both want tonight to run smoothly without stress, right?",
+            "correct": true,
+            "feedback": "Gets an immediate shared 'yes'."
+          },
+          {
+            "text": "One of you is going to have to compromise.",
+            "feedback": "Triggers defensiveness."
+          }
+        ]
+      }
+    ],
+    "signOff": "Agree on the destination before arguing about the hallway."
+  },
+  {
+    "id": "lesson-let-them-talk",
+    "principle": "let-them-talk",
+    "title": "Let the other person do a great deal of the talking",
+    "summary": {
+      "lead": "People know far more about their own feelings and needs than you do.",
+      "points": [
+        "Let them unpack the whole story before pitching."
+      ]
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Arthur seems upset about the changed pastry tray. What's your first move?",
+        "options": [
+          {
+            "text": "Give a full history of the new bakery contract.",
+            "feedback": "Talks over the real emotional reason."
+          },
+          {
+            "text": "Ask what he misses most about the old breakfast spread and just listen.",
+            "correct": true,
+            "feedback": "Lets him speak and reveals what actually matters."
+          }
+        ]
+      }
+    ],
+    "signOff": "Give them the floor—you'll hear the real clue."
+  },
+  {
+    "id": "lesson-their-idea",
+    "principle": "their-idea",
+    "title": "Let the other person feel that the idea is his or hers",
+    "summary": {
+      "lead": "People trust conclusions they helped shape far more than orders handed to them.",
+      "points": []
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "How do you help Maya shift the floral arrangement without taking over her event?",
+        "options": [
+          {
+            "text": "What if we tried two placements—near the arch or framing the entrance—which feels closer to your vision?",
+            "correct": true,
+            "feedback": "She owns the decision."
+          },
+          {
+            "text": "Put them by the door, it looks way better.",
+            "feedback": "Overrides her ownership."
+          }
+        ]
+      }
+    ],
+    "signOff": "Plant the seed and let them enjoy the bloom."
+  },
+  {
+    "id": "lesson-their-view",
+    "principle": "their-view",
+    "title": "Try honestly to see things from the other person's point of view",
+    "summary": {
+      "lead": "Pause and ask: 'Why would a reasonable person react this way?' Empathy turns conflict into collaboration.",
+      "points": []
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Evelyn is curt after a delayed flight and a tight deadline. What mindset helps most?",
+        "options": [
+          {
+            "text": "She's probably exhausted and scared of missing a huge career moment.",
+            "correct": true,
+            "feedback": "Reframes her tone through empathy."
+          },
+          {
+            "text": "She's just naturally rude to hotel staff.",
+            "feedback": "Closes the door on understanding."
+          }
+        ]
+      }
+    ],
+    "signOff": "Stand behind their shoes before answering from behind our desk."
+  },
+  {
+    "id": "lesson-sympathize",
+    "principle": "sympathize",
+    "title": "Be sympathetic with the other person's ideas and desires",
+    "summary": {
+      "lead": "A magic phrase for tension: 'I don't blame you one iota for feeling as you do.'",
+      "points": []
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Arthur wishes the hotel never changed a single lamp. Which response shows sympathy?",
+        "options": [
+          {
+            "text": "If I'd spent 22 springs here, I'd want my favorite corners to stay timeless too.",
+            "correct": true,
+            "feedback": "Warmly validates his desire."
+          },
+          {
+            "text": "Hotels have to modernize or go out of business.",
+            "feedback": "Cold and dismissive."
+          }
+        ]
+      }
+    ],
+    "signOff": "Validation costs nothing and buys immense goodwill."
+  },
+  {
+    "id": "lesson-nobler-motives",
+    "principle": "nobler-motives",
+    "title": "Appeal to the nobler motives",
+    "summary": {
+      "lead": "Most people like to think of themselves as fair, honest, and thoughtful.",
+      "points": [
+        "Speak to their highest character."
+      ]
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Julian notices peeling paint in the hallway. How do you respond?",
+        "options": [
+          {
+            "text": "Honestly, we've put every dollar into keeping our staff and regular guests cared for while restoring piece by piece—I know you appreciate the heart behind an old place.",
+            "correct": true,
+            "feedback": "Honest and appeals to his appreciation of authenticity."
+          },
+          {
+            "text": "Please don't write about that, it's unfair.",
+            "feedback": "Defensive and fearful."
+          }
+        ]
+      }
+    ],
+    "signOff": "Hand them the mirror that shows their best self."
+  },
+  {
+    "id": "lesson-dramatize",
+    "principle": "dramatize",
+    "title": "Dramatize your ideas",
+    "summary": {
+      "lead": "Facts alone can feel flat—paint a vivid picture so people can actually see and feel the solution.",
+      "points": []
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Maya's original venue flooded and she's terrified the backup ballroom looks plain.",
+        "options": [
+          {
+            "text": "Picture the warm brass lamps dimmed low, string lights across the mirror wall, and guests walking straight into golden glow.",
+            "correct": true,
+            "feedback": "Vivid, reassuring, and turns panic into excitement."
+          },
+          {
+            "text": "The room meets fire code and fits 60 chairs.",
+            "feedback": "Accurate, but uninspiring."
+          }
+        ]
+      }
+    ],
+    "signOff": "Don't just say 'it'll be nice'—help them see the candlelight."
+  },
+  {
+    "id": "lesson-challenge",
+    "principle": "challenge",
+    "title": "Throw down a challenge",
+    "summary": {
+      "lead": "When nothing else works, invite someone into a meaningful challenge—the chance to prove their curiosity or skill.",
+      "points": []
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "How do you invite Julian to look past first impressions of The Grand Cordial?",
+        "options": [
+          {
+            "text": "Spend the weekend talking to the guests who keep coming back—see if you can figure out why this place sticks with them.",
+            "correct": true,
+            "feedback": "Playful, confident, and appeals to his craft as a writer."
+          },
+          {
+            "text": "Give us a good review, we really need it.",
+            "feedback": "Sounds desperate."
+          }
+        ]
+      }
+    ],
+    "signOff": "A good mystery keeps even a skeptical writer leaning forward."
+  },
+  {
+    "id": "lesson-begin-with-praise",
+    "principle": "begin-with-praise",
+    "title": "Begin with praise and honest appreciation",
+    "summary": {
+      "lead": "It is always easier to listen to honest feedback after you've heard sincere appreciation for what you're doing well.",
+      "points": []
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Leo set the brunch table beautifully but forgot the gluten-free tags. How do you open?",
+        "options": [
+          {
+            "text": "This layout looks sharp and inviting, Leo! Let's add one quick thing so our gluten-free guests feel just as looked after.",
+            "correct": true,
+            "feedback": "Honest praise first, easy correction second."
+          },
+          {
+            "text": "You forgot the dietary tags again.",
+            "feedback": "Instant deflation."
+          }
+        ]
+      }
+    ],
+    "signOff": "Warm the teapot before pouring the strong tea."
+  },
+  {
+    "id": "lesson-indirect-mistakes",
+    "principle": "indirect-mistakes",
+    "title": "Call attention to people's mistakes indirectly",
+    "summary": {
+      "lead": "Small swaps—like using 'and' instead of 'but'—keep feedback constructive instead of stinging.",
+      "points": []
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Which wording corrects Leo's coffee-tray balance indirectly?",
+        "options": [
+          {
+            "text": "You're doing great, but you're holding the tray crooked.",
+            "feedback": "'But' erases the compliment."
+          },
+          {
+            "text": "You're getting much faster, and tucking your elbow in keeps the cups rock-steady around that corner.",
+            "correct": true,
+            "feedback": "Uses 'and' to guide cleanly without scolding."
+          }
+        ]
+      }
+    ],
+    "signOff": "A gentle nudge steers better than a whistle blast."
+  },
+  {
+    "id": "lesson-own-mistakes-first",
+    "principle": "own-mistakes-first",
+    "title": "Talk about your own mistakes before criticizing the other person",
+    "summary": {
+      "lead": "Admitting you stumbled at the same step makes feedback feel human and safe instead of lecturing.",
+      "points": []
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Leo looks crushed after mislabeling two room keys. What helps him reset?",
+        "options": [
+          {
+            "text": "My very first week I sent Room 214's luggage straight to the kitchen. Let's double-check the brass tags together.",
+            "correct": true,
+            "feedback": "Humility makes the fix feel safe."
+          },
+          {
+            "text": "Just pay closer attention next time.",
+            "feedback": "Doesn't help him recover."
+          }
+        ]
+      }
+    ],
+    "signOff": "Even head bellhops dropped a teacup on their first Friday."
+  },
+  {
+    "id": "lesson-ask-dont-order",
+    "principle": "ask-dont-order",
+    "title": "Ask questions instead of giving direct orders",
+    "summary": {
+      "lead": "Questions spark pride and creative problem-solving; barked orders spark silent resentment.",
+      "points": []
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Maya is juggling three tasks at once with her volunteer crew. What do you suggest she say?",
+        "options": [
+          {
+            "text": "Go move those chairs now and then fix the welcome sign.",
+            "feedback": "Barking orders raises everyone's stress."
+          },
+          {
+            "text": "Which part feels easiest for you to tackle first while I handle the sign?",
+            "correct": true,
+            "feedback": "Invites ownership and keeps calm."
+          }
+        ]
+      }
+    ],
+    "signOff": "A good question hands over the steering wheel."
+  },
+  {
+    "id": "lesson-save-face",
+    "principle": "save-face",
+    "title": "Let the other person save face",
+    "summary": {
+      "lead": "Never humiliate someone in front of guests, family, or coworkers.",
+      "points": [
+        "Preserve dignity even when fixing a blunder."
+      ]
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "A vendor delivered white roses instead of blush in front of Maya's family. What do you say?",
+        "options": [
+          {
+            "text": "Wow, they really messed up your order, didn't they?",
+            "feedback": "Highlights the mistake publicly."
+          },
+          {
+            "text": "These crisp white roses actually tie the linen napkins together beautifully—I can grab a ribbon accent if you'd like.",
+            "correct": true,
+            "feedback": "Protects Maya's composure and solves it gracefully."
+          }
+        ]
+      }
+    ],
+    "signOff": "Quiet fixes keep tall spirits."
+  },
+  {
+    "id": "lesson-praise-improvement",
+    "principle": "praise-improvement",
+    "title": "Praise the slightest improvement and praise every improvement",
+    "summary": {
+      "lead": "Hearty, honest praise for small wins fuels rapid growth far better than waiting for perfection.",
+      "points": []
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Leo balances a smaller tray smoothly across the lobby for the first time.",
+        "options": [
+          {
+            "text": "Notice how steady that was? Smooth as silk around the corner!",
+            "correct": true,
+            "feedback": "Locks in the small win immediately."
+          },
+          {
+            "text": "Finally! Now do it with a full tray.",
+            "feedback": "Undermines the progress."
+          }
+        ]
+      }
+    ],
+    "signOff": "Cheer every steady step up the stairs."
+  },
+  {
+    "id": "lesson-fine-reputation",
+    "principle": "fine-reputation",
+    "title": "Give the other person a fine reputation to live up to",
+    "summary": {
+      "lead": "People rise to the version of themselves you sincerely believe in.",
+      "points": []
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Before Sunday's farewell brunch rush, how do you motivate Leo?",
+        "options": [
+          {
+            "text": "You've got the calmest eye in the kitchen when things get busy—I'm counting on you to keep the pass smooth.",
+            "correct": true,
+            "feedback": "Gives him a proud standard to live up to."
+          },
+          {
+            "text": "Please don't panic today.",
+            "feedback": "Plants the expectation of failure."
+          }
+        ]
+      }
+    ],
+    "signOff": "Name the pro inside the rookie."
+  },
+  {
+    "id": "lesson-easy-to-fix",
+    "principle": "easy-to-fix",
+    "title": "Use encouragement. Make the fault seem easy to correct",
+    "summary": {
+      "lead": "When a skill feels daunting, people freeze.",
+      "points": [
+        "Shrink the fix into one tiny, doable adjustment."
+      ]
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Leo is overwhelmed trying to memorize dietary notes for brunch.",
+        "options": [
+          {
+            "text": "It's just one quick color-coded dot per card—you'll have it down in two minutes.",
+            "correct": true,
+            "feedback": "Makes the adjustment feel light and achievable."
+          },
+          {
+            "text": "You have to memorize all 12 allergies right now.",
+            "feedback": "Overwhelming."
+          }
+        ]
+      }
+    ],
+    "signOff": "Big fixes feel heavy; small tweaks feel doable."
+  },
+  {
+    "id": "lesson-happy-to-act",
+    "principle": "happy-to-act",
+    "title": "Make the other person happy about doing the thing you suggest",
+    "summary": {
+      "lead": "Connect the task to their pride, joy, and purpose so acting feels rewarding rather than heavy.",
+      "points": []
+    },
+    "checks": [
+      {
+        "type": "rewrite",
+        "prompt": "Maya is nervous about delegating the toast cue to her younger brother.",
+        "options": [
+          {
+            "text": "He'd be thrilled to feel trusted with the spotlight moment—and you'll finally get to sit down and enjoy your dinner.",
+            "correct": true,
+            "feedback": "Makes both of them happy about the plan."
+          },
+          {
+            "text": "Just tell him he has to do it.",
+            "feedback": "No joy or ownership."
+          }
+        ]
+      }
+    ],
+    "signOff": "Send them off smiling, not just nodding."
+  }
+]

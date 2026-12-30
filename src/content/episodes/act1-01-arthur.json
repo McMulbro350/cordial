@@ -1,0 +1,96 @@
+{
+  "id": "act1-01-arthur",
+  "act": 1,
+  "order": 1,
+  "title": "The wrong key",
+  "guest": "arthur",
+  "backdrop": "lobby",
+  "time": "4:15 PM",
+  "minutes": 2,
+  "principle": "dont-criticize",
+  "openingExpression": "annoyed",
+  "start": "intro",
+  "nodes": {
+    "intro": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "annoyed",
+      "text": "Twenty-two springs I've stayed in Room 214. And today? The desk hands me 216 like I'm a stranger.",
+      "next": "intro-choice"
+    },
+    "intro-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Housekeeping always mixes up Fridays.",
+          "moodDelta": -1,
+          "next": "intro-reply-1"
+        },
+        {
+          "text": "You're right to want your usual room, Arthur. Let's get you a hot cup of tea while I check 214 myself.",
+          "moodDelta": 1,
+          "next": "intro-reply-2"
+        },
+        {
+          "text": "Room 216 is technically identical.",
+          "moodDelta": 0,
+          "next": "intro-reply-3"
+        }
+      ]
+    },
+    "intro-reply-1": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "annoyed",
+      "text": "Hmph. Not exactly reassuring.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-2": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "warm",
+      "text": "Well... at least someone remembers how I take my afternoon.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-3": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "neutral",
+      "text": "Technically isn't why I come back here.",
+      "next": "beat2-choice"
+    },
+    "beat2-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Sit tight, I'll yell if it's ready.",
+          "moodDelta": -1,
+          "next": "beat2-reply-1"
+        },
+        {
+          "text": "Tell me—is it the morning light in 214 you love most?",
+          "moodDelta": 1,
+          "next": "beat2-reply-2"
+        }
+      ]
+    },
+    "beat2-reply-1": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "annoyed",
+      "text": "Please don't.",
+      "next": "end"
+    },
+    "beat2-reply-2": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "warm",
+      "text": "Ha! Yes. That window gets the best sun.",
+      "next": "end"
+    },
+    "end": {
+      "type": "end"
+    }
+  },
+  "takeaway": "Never trade blame for a bellhop's best trick: listen first, fix second."
+}

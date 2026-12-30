@@ -1,0 +1,84 @@
+{
+  "id": "act1-04-maya",
+  "act": 1,
+  "order": 4,
+  "title": "Missing florals",
+  "guest": "maya",
+  "backdrop": "ballroom",
+  "time": "5:30 PM",
+  "minutes": 2,
+  "principle": "admit-mistakes",
+  "openingExpression": "neutral",
+  "start": "intro",
+  "nodes": {
+    "intro": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "neutral",
+      "text": "The florist went to the old flooded venue! My rehearsal dinner starts in two hours!",
+      "next": "intro-choice"
+    },
+    "intro-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Take a breath with me, Maya. I'll call them right now and get the van redirected.",
+          "moodDelta": 1,
+          "next": "intro-reply-1"
+        },
+        {
+          "text": "That's why you should always double-check vendors.",
+          "moodDelta": -1,
+          "next": "intro-reply-2"
+        },
+        {
+          "text": "Do you have their receipt?",
+          "moodDelta": 0,
+          "next": "intro-reply-3"
+        }
+      ]
+    },
+    "intro-reply-1": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "warm",
+      "text": "Okay... okay, thank you for not panicking too.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-2": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "annoyed",
+      "text": "Not helpful right now!",
+      "next": "beat2-choice"
+    },
+    "intro-reply-3": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "neutral",
+      "text": "Yes, on my clipboard.",
+      "next": "beat2-choice"
+    },
+    "beat2-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "While they drive over, what's one detail that matters most to you first?",
+          "moodDelta": 1,
+          "next": "beat2-reply-1"
+        }
+      ]
+    },
+    "beat2-reply-1": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "warm",
+      "text": "The head table candles. Definitely.",
+      "next": "end"
+    },
+    "end": {
+      "type": "end"
+    }
+  },
+  "takeaway": "Calmness is contagious—especially when the roses are on the wrong side of town."
+}

@@ -1,0 +1,72 @@
+{
+  "id": "act3-02-julian",
+  "act": 3,
+  "order": 2,
+  "title": "Peeling paint",
+  "guest": "julian",
+  "backdrop": "lobby",
+  "time": "4:00 PM",
+  "minutes": 2,
+  "principle": "nobler-motives",
+  "openingExpression": "neutral",
+  "start": "intro",
+  "nodes": {
+    "intro": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "neutral",
+      "text": "Charming place, though the hallway molding could use a fresh coat. Hard times?",
+      "next": "intro-choice"
+    },
+    "intro-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Honestly, we put our budget into keeping the staff and regulars cared for while restoring room by room. You seem like someone who notices heart over gloss.",
+          "moodDelta": 1,
+          "next": "intro-reply-1"
+        },
+        {
+          "text": "Please don't put that in your article.",
+          "moodDelta": -1,
+          "next": "intro-reply-2"
+        }
+      ]
+    },
+    "intro-reply-1": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "warm",
+      "text": "Fair answer. Most places just hide behind wallpaper.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-2": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "annoyed",
+      "text": "Relax, I wasn't going to.",
+      "next": "beat2-choice"
+    },
+    "beat2-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Stick around for tonight's dinner—you'll see why guests keep coming back.",
+          "moodDelta": 1,
+          "next": "beat2-reply-1"
+        }
+      ]
+    },
+    "beat2-reply-1": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "warm",
+      "text": "Challenge accepted.",
+      "next": "end"
+    },
+    "end": {
+      "type": "end"
+    }
+  },
+  "takeaway": "Honesty appeals to people's better nature far faster than spin."
+}

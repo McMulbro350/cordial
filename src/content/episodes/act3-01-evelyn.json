@@ -1,0 +1,72 @@
+{
+  "id": "act3-01-evelyn",
+  "act": 3,
+  "order": 1,
+  "title": "Missing towels",
+  "guest": "evelyn",
+  "backdrop": "hallway",
+  "time": "2:15 PM",
+  "minutes": 2,
+  "principle": "admit-mistakes",
+  "openingExpression": "neutral",
+  "start": "intro",
+  "nodes": {
+    "intro": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "neutral",
+      "text": "I requested extra towels an hour ago—still nothing.",
+      "next": "intro-choice"
+    },
+    "intro-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "That's completely on me, Evelyn—I missed logging it earlier. I'm bringing a fresh stack up right now.",
+          "moodDelta": 1,
+          "next": "intro-reply-1"
+        },
+        {
+          "text": "The laundry team must be backed up.",
+          "moodDelta": -1,
+          "next": "intro-reply-2"
+        }
+      ]
+    },
+    "intro-reply-1": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "warm",
+      "text": "...Thank you for not making an excuse. Really.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-2": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "annoyed",
+      "text": "I've heard that already.",
+      "next": "beat2-choice"
+    },
+    "beat2-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Anything else to make your prep easier before 3 PM?",
+          "moodDelta": 1,
+          "next": "beat2-reply-1"
+        }
+      ]
+    },
+    "beat2-reply-1": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "warm",
+      "text": "No, you've got it handled.",
+      "next": "end"
+    },
+    "end": {
+      "type": "end"
+    }
+  },
+  "takeaway": "Fast, honest ownership turns friction into respect."
+}
