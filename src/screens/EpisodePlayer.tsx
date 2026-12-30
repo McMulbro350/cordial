@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { Backdrop, Figure } from '../art';
+import { showsMood } from '../art';
+import { Stage } from '../art/Stage';
 import { Finish } from '../components/Finish';
 import { Overlay } from '../components/Overlay';
 import { blockLook } from '../components/ui';
@@ -61,29 +62,30 @@ export function EpisodePlayer({ episode, onClose, responder = scriptedResponder 
 
   return (
     <Overlay title={episode.title} progress={progress} onClose={onClose}>
-      <div className="relative min-h-0 flex-1 overflow-hidden" onClick={now.kind === 'line' ? next : undefined}>
-        <div className="absolute inset-0"><Backdrop id={episode.backdrop} /></div>
-        <div key={state.expression} className="pop absolute inset-x-0 bottom-2 top-3 mx-auto max-w-md" role="img" aria-label={`${guest.name}, ${state.expression}`}><Figure id={episode.guest} pose={state.expression} className="h-full w-full" /></div>
-        <span className="absolute inset-0 shadow-[inset_0_7px_10px_rgb(20_47_67/0.35)]" />
-        <p key={`${state.expression}-tag`} className={`felt stamped meta absolute bottom-3 right-[max(12px,calc(50%-240px))] rounded-[5px] px-3 py-1.5 shadow-[2px_2px_0_var(--color-navy)] ${MOOD[state.expression]}`}>{state.expression}</p>
+      <div className="min-h-0 flex-1" role="img" aria-label={`${guest.name}, ${state.expression}`} onClick={now.kind === 'line' ? next : undefined}>
+        <Stage room={episode.backdrop} id={episode.guest} pose={state.expression} animateIn className="h-full">
+          {showsMood(episode.guest, state.expression) && (
+            <p key={state.expression} className={`stamped meta absolute bottom-3 right-[max(12px,calc(50%-240px))] border-[1.5px] border-navy px-2.5 py-1 ${MOOD[state.expression]}`}>{state.expression}</p>
+          )}
+        </Stage>
       </div>
       <p className={`${blockLook('navy')} meta shrink-0 px-3 py-1.5 text-center`}>{ticket(episode)}</p>
-      <div className="felt shrink-0 px-3 pb-4 pt-3.5">
+      <div className="ink shrink-0 px-3 pb-4 pt-3.5">
         <div className="mx-auto max-w-2xl">
           {now.kind === 'line' ? (
-            <button type="button" autoFocus onClick={next} className="patch stitch press flex min-h-44 w-full flex-col bg-leaf px-5 pb-4 pt-4 text-left">
-              <span className="felt meta -rotate-1 self-start rounded-[5px] bg-berry px-2.5 py-1 text-leaf">{who ?? 'The scene'}</span>
+            <button type="button" autoFocus onClick={next} className="card press flex min-h-44 w-full flex-col bg-leaf px-5 pb-4 pt-4 text-left">
+              <span className="ink meta self-start rounded-[5px] bg-berry px-2.5 py-1 text-leaf">{who ?? 'The scene'}</span>
               <span className={`mt-3 block flex-1 ${who ? 'quote text-[28px]' : 'text-lg leading-snug'}`} aria-live="polite">{who ? `“${now.line.text}”` : now.line.text}</span>
               <span className="meta mt-3 self-end text-berry">Tap to continue</span>
             </button>
           ) : (
             <>
-              <p className="felt meta inline-block -rotate-1 rounded-[5px] bg-berry px-2.5 py-1 text-leaf">{who ?? 'The scene'}</p>
+              <p className="ink meta inline-block rounded-[5px] bg-berry px-2.5 py-1 text-leaf">{who ?? 'The scene'}</p>
               <p className="quote mt-2 text-[25px]">{now.node.prompt ?? (who ? `“${spoken?.text}”` : spoken?.text)}</p>
-              <div className="patch mt-3 overflow-hidden border-2 border-teal bg-leaf">
+              <div className="card mt-3 overflow-hidden bg-leaf">
                 {shuffled(now.node.options.map((o, i) => ({ o, i })), `${episode.id}-${state.nodeId}`).map(({ o, i }, n) => (
-                  <button key={i} type="button" disabled={waiting} onClick={() => reply(i, o.text)} className="block w-full px-4 text-left text-navy -outline-offset-4 active:bg-berry active:text-leaf">
-                    {n > 0 && <span className="dots block text-teal" />}<span className="flex min-h-13 items-center py-2.5 font-bold leading-snug">{o.text}</span>
+                  <button key={i} type="button" disabled={waiting} onClick={() => reply(i, o.text)} className="group block w-full px-4 text-left text-navy -outline-offset-4 transition-colors hover:bg-paper active:bg-berry active:text-leaf">
+                    {n > 0 && <span className="dots block text-teal" />}<span className="flex min-h-14 items-center py-3 font-bold leading-snug">{o.text}</span>
                   </button>
                 ))}
               </div>

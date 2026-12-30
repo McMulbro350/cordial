@@ -1,6 +1,6 @@
 # Cordial
 
-A people-skills practice app set in a felt grand hotel. New here? Start with
+A people-skills practice app set in a painted grand hotel with felt guests. New here? Start with
 [PROJECT.md](PROJECT.md). Not affiliated with or endorsed by Dale Carnegie & Associates.
 
 React + TypeScript + Tailwind. Three tabs: Handbook, Guests, Missions.

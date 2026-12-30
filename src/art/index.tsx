@@ -16,7 +16,6 @@
 import type { CSSProperties } from 'react';
 import { IDLE, IDLE_DEFAULT } from '../config';
 import type { BackdropId, Expression, GuestId, Standing } from '../types/content';
-import { DrawnBackdrop } from './Backdrops';
 import { FeltBadge } from './FeltBadge';
 
 export type CharacterId = GuestId | 'barnaby';
@@ -62,7 +61,8 @@ function IdleSprite({ id, src, happy, className }: { id: CharacterId; src: strin
 
 export function Backdrop({ id }: { id: BackdropId }) {
   const src = byName[`backdrops/${id}`];
-  return src ? <img src={src} alt="" className="h-full w-full object-cover object-bottom" /> : <DrawnBackdrop id={id} />;
+  // Until a room is painted, the stage shows its plain warm ground.
+  return src ? <img src={src} alt="" /> : null;
 }
 
 /** Whole character, feet on the bottom edge. Give it a sized parent. */
@@ -73,6 +73,13 @@ export function Figure({ id, pose, className = '' }: { id: CharacterId; pose?: P
   const src = characterArt(id, pose);
   if (src) return <img src={src} alt="" className={`object-contain object-bottom drop-shadow-[0_3px_0_rgb(20_47_67/0.25)] ${className}`} />;
   return <span className={`grid place-items-center ${className}`}><span className="block aspect-square max-h-[74%] w-full max-w-[300px]"><FeltBadge id={id} /></span></span>;
+}
+
+/** True when the picture can show this mood, so the mood stamp never contradicts the face. */
+export function showsMood(id: CharacterId, mood: Expression): boolean {
+  if (mood === 'neutral' || mood === 'warm') return true;
+  const drawn = byName[`guests/${id}-${mood}`] ?? byName[`guests/${id}-${mood}-idle`];
+  return !!drawn || (!characterArt(id) && !stripFor(id));
 }
 
 /** Head and shoulders, cut off by the bottom of its box. */

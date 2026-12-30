@@ -9,7 +9,7 @@ function MissionCard({ m }: { m: Mission }) {
   const done = missionDone(m);
   return (
     <li className="min-w-0">
-      <button type="button" aria-pressed={done} onClick={() => toggleMission(m)} className={`patch stitch press flex w-full items-center gap-3 p-4 text-left ${done ? 'bg-paper' : 'bg-cream'}`}>
+      <button type="button" aria-pressed={done} onClick={() => toggleMission(m)} className={`card press flex w-full items-center gap-3 p-4 text-left ${done ? 'bg-paper' : 'bg-cream'}`}>
         <span className="min-w-0 flex-1">
           <span className="title block text-[29px]">{m.title}</span>
           <span className="dots my-2.5 block text-teal" />
@@ -33,7 +33,7 @@ export function Missions() {
           const list = currentMissions(cadence);
           return (
             <Frame key={cadence} title={title} note={note} block={block}>
-              {list.length ? <ul className="felt grid grid-cols-1 gap-4 p-3 pb-4">{list.map((m) => <MissionCard key={m.id} m={m} />)}</ul> : <p className="p-4">No missions posted yet.</p>}
+              {list.length ? <ul className="ink grid grid-cols-1 gap-4 p-3 pb-4">{list.map((m) => <MissionCard key={m.id} m={m} />)}</ul> : <p className="p-4">No missions posted yet.</p>}
             </Frame>
           );
         })}

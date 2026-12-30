@@ -27,7 +27,7 @@ export function Handbook() {
           const list = principles.filter((p) => p.part === part.number);
           return (
             <Frame key={part.number} title={part.title} note={`Part ${ROMAN[part.number]}`} block={BLOCKS[part.number]}>
-              <ol className="felt relative px-3 py-1.5">
+              <ol className="ink relative px-3 py-1.5">
                 <svg className="absolute left-3 top-1.5 h-full w-24" aria-hidden>
                   <path fill="none" stroke="var(--color-teal)" strokeWidth="3" strokeDasharray="7 6" strokeLinecap="round"
                     d={list.map((_, i) => { const y = i * ROW + ROW / 2; return i ? `C${xAt(i - 1)} ${y - ROW / 2} ${xAt(i)} ${y - ROW / 2} ${xAt(i)} ${y}` : `M${xAt(0)} ${y}`; }).join('')} />

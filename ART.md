@@ -8,6 +8,16 @@ in a hotel diorama. Movement is slight.
 
 Palette: cream `#F4EFE6`, teal `#176B6D`, navy `#142F43`, wine `#9B234E`, brass `#C88A1E`.
 
+## Rooms
+
+Painted, never felt: muted gouache on rough paper, warm light from the left, one shared
+palette and floor line. Quiet middle third, uneven detail at the sides, nothing eye-catching
+near a character's head, no stitching, people or text. The app softens each room and adds a
+pale haze and a floor shadow, so the felt figure stands out.
+
+Files go in `src/art/custom/backdrops/<room>.webp`, 1500 by 1000. Done: lobby, breakfast,
+hallway, ballroom. Needed: kitchen (a plain warm ground shows until then).
+
 ## References
 
 - `art/reference/barnaby-concept-sheet.webp` and `guests-concept-sheet.webp`: concept

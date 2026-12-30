@@ -17,7 +17,7 @@ const choice = (picked: boolean, ok: boolean) =>
 function Spot({ check, locked, onResult }: CheckProps<SpotCheck>) {
   const [pick, setPick] = useState(-1);
   return (
-    <div className="patch overflow-hidden border-2 border-teal bg-leaf">
+    <div className="card overflow-hidden bg-leaf">
       {check.segments.map((s, i) => (
         <button key={i} type="button" disabled={locked} className={`quote text-[26px] ${i ? 'dots border-teal/50!' : ''} ${choice(pick === i, !!s.defensive)}`}
           onClick={() => { setPick(i); onResult({ ok: !!s.defensive, text: s.defensive ? check.explain : 'Try another part.' }); }}>{s.text}</button>
@@ -32,7 +32,7 @@ function Rewrite({ check, seed, locked, onResult }: CheckProps<RewriteCheck>) {
   return (
     <>
       {check.original && <p className="quote mb-5 text-[28px]">“{check.original}”</p>}
-      <div className="patch overflow-hidden border-2 border-teal bg-leaf">
+      <div className="card overflow-hidden bg-leaf">
         {options.map((o, i) => (
           <button key={i} type="button" disabled={locked} className={`${i ? 'dots border-teal/50!' : ''} font-medium ${choice(pick === i, !!o.correct)}`}
             onClick={() => { setPick(i); onResult({ ok: !!o.correct, text: o.feedback }); }}>{o.text}</button>
@@ -45,10 +45,10 @@ function Rewrite({ check, seed, locked, onResult }: CheckProps<RewriteCheck>) {
 function Builder({ check, seed, locked, onResult }: CheckProps<BuilderCheck>) {
   const [chips] = useState(() => shuffled([...check.answer, ...(check.decoys ?? [])], seed));
   const [used, setUsed] = useState<number[]>([]);
-  const chip = 'patch press min-h-11 rounded-[9px]! bg-leaf px-3.5 py-2 font-bold';
+  const chip = 'card press min-h-11  bg-leaf px-3.5 py-2 font-bold';
   return (
     <>
-      <div className="flex min-h-32 flex-wrap rounded-[13px] border-2 border-dashed border-teal bg-paper content-start gap-2.5 p-3" aria-label="Your sentence">
+      <div className="flex min-h-32 flex-wrap rounded-[4px] border-2 border-dashed border-teal bg-paper content-start gap-2.5 p-3" aria-label="Your sentence">
         {used.length ? used.map((c) => <button key={c} type="button" disabled={locked} className={chip} onClick={() => setUsed(used.filter((u) => u !== c))}>{chips[c]}</button>) : <p>Tap the pieces in order.</p>}
       </div>
       <div className="my-5 flex flex-wrap gap-2.5">
@@ -83,17 +83,17 @@ export function LessonPlayer({ lesson, onClose }: { lesson: HandbookLesson; onCl
     <Overlay title={lesson.title} note={step > 0 && step <= total ? `${step} of ${total}` : undefined} progress={step / (total + 1)} onClose={onClose}>
       {step > total ? <Finish title="Lesson learned" line={lesson.signOff} isNew={checkIns > before} onDone={onClose} /> : (
         <>
-          <div className="felt gutter flex-1 overflow-y-auto py-5">
+          <div className="ink gutter flex-1 overflow-y-auto py-5">
             <div className="mx-auto max-w-xl">
               {step === 0 ? (
-                <article className="felt rounded-[18px] bg-teal p-[7px]"><div className="overflow-hidden rounded-[12px] bg-leaf">
+                <article className="ink rounded-[5px] bg-teal p-[7px]"><div className="overflow-hidden rounded-[2px] bg-leaf">
                   <header className={`${blockLook('berry')} relative min-h-44 px-4 pb-4 pt-3.5`}>
                     <p className="meta">Principle {principles.findIndex((p) => p.id === lesson.principle) + 1}</p>
                     <hr className="dots my-3 mr-[116px]" />
                     <h2 className={`title pr-[112px] ${lesson.title.length > 42 ? 'text-[29px]' : 'text-[38px]'}`}>{lesson.title}</h2>
                     <Bust id="barnaby" pose="neutral" className="absolute bottom-0 right-1.5 h-[132px] w-[106px]" />
                   </header>
-                  <div className="felt px-4 pb-3 pt-4">
+                  <div className="ink px-4 pb-3 pt-4">
                     <p className="quote text-[27px]">{lesson.summary.lead}</p>
                     <ul className="mt-4">{lesson.summary.points.map((p) => <li key={p} className="font-bold"><span className="dots block text-teal" /><span className="block py-3.5">{p}</span></li>)}</ul>
                   </div>
@@ -109,7 +109,7 @@ export function LessonPlayer({ lesson, onClose }: { lesson: HandbookLesson; onCl
             </div>
           </div>
           {(step === 0 || result) && (
-            <footer className={`gutter felt shrink-0 pb-5 pt-4 ${!result ? 'bg-paper' : result.ok ? 'bg-teal text-leaf' : 'bg-berry text-leaf'}`}>
+            <footer className={`gutter ink shrink-0 pb-5 pt-4 ${!result ? 'bg-paper' : result.ok ? 'bg-teal text-leaf' : 'bg-berry text-leaf'}`}>
               <div className="mx-auto max-w-xl" aria-live="polite">
                 {result && <div className="mb-4 flex items-end gap-3"><Bust id="barnaby" pose={result.ok ? 'delighted' : 'surprised'} className="-mt-10 h-[112px] w-[90px] shrink-0" />
                   <p className="min-w-0"><strong className="quote block text-[26px]">{(result.ok ? barnaby.correct : barnaby.incorrect)[step % 2]}</strong>{result.text}</p></div>}

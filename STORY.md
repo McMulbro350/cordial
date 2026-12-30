@@ -10,6 +10,10 @@ hotel. Barnaby, the head bellhop, is their mentor. A mystery critic is staying t
 weekend and will decide the hotel's fate. Nobody knows who it is, so treating everyone
 well is the point.
 
+**The critic is Arthur.** Julian looks like the critic and is the red herring. Nothing may
+give this away before the last shift. The current finale still has Julian as the critic and
+is being rewritten.
+
 ## Shape
 
 | Act | When | Shifts so far |
@@ -30,13 +34,11 @@ well is the point.
   Responds to calm and respect for her time.
 - **Maya Lin, ballroom:** event planner whose original venue flooded. The rehearsal dinner is
   Friday night and the wedding dinner is Saturday night (Saturday awaits approval). Afraid of letting people down.
-- **Julian Brooks, Room 308:** skeptical travel writer with a leather notebook. In the
-  finale he says he writes for The Meridian Review.
+- **Julian Brooks, Room 308:** skeptical travel writer with a leather notebook. The
+  obvious suspect, but not the critic.
 - **Leo, kitchen:** nervous rookie. Drops trays, grows with specific praise.
 
 ## Open
 
-- **The critic.** Julian looks like the critic from his first scene, and then he is. The
-  owner is deciding whether to change this.
 - **Whose dinner is it?** Maya is the planner, but two lessons read as if it is her own
   family's dinner. Scripts should treat her as the planner until this is settled.

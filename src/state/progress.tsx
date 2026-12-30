@@ -1,7 +1,7 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { CHECK_IN_MODE, MISSIONS_SHOWN, STANDING } from '../config';
 import { guestById, guestEpisodes, missions } from '../content';
-import type { GuestId, Mission, Standing } from '../types/content';
+import type { GuestEpisode, GuestId, Mission, Standing } from '../types/content';
 import { dayKey, dayNumber, shift, weekKey } from './dates';
 
 const KEY = 'cordial.v1';
@@ -75,7 +75,15 @@ function useProgressValue() {
     const now = new Date();
     const score = (id: GuestId) =>
       guestEpisodes.filter((e) => e.guest === id).reduce((n, e) => n + (saved.episodes[e.id] ?? 0), guestById(id).startingMood);
+    const played = (e: GuestEpisode) => saved.episodes[e.id] !== undefined;
+    /** Acts open in order. An act already started stays open. */
+    const actOpen = (n: number) =>
+      n === 1 || guestEpisodes.some((e) => e.act === n && played(e)) || guestEpisodes.filter((e) => e.act < n).every(played);
+    const finale = guestEpisodes.at(-1);
     return {
+      actOpen,
+      /** The finale also waits for every other shift. */
+      episodeOpen: (e: GuestEpisode) => actOpen(e.act) && (e !== finale || played(e) || guestEpisodes.every((x) => x === finale || played(x))),
       checkIns: countCheckIns(saved.activity, now),
       checkedInToday: (saved.activity[today]?.length ?? 0) > 0,
       week: Array.from({ length: 7 }, (_, i) => {

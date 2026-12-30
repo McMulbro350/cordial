@@ -10,7 +10,7 @@ export function CheckInCard({ onClose }: { onClose: () => void }) {
   useEffect(() => { ref.current?.showModal(); }, []);
   return (
     <dialog ref={ref} aria-labelledby="ci-title" onCancel={(e) => { e.preventDefault(); onClose(); }} onClick={(e) => e.target === ref.current && onClose()}
-      className="felt m-auto rounded-[18px] border-[7px] border-teal bg-cream w-[min(420px,calc(100%-32px))] p-0 text-navy backdrop:bg-navy/75">
+      className="ink m-auto rounded-[5px] border-[7px] border-teal bg-cream w-[min(420px,calc(100%-32px))] p-0 text-navy backdrop:bg-navy/75">
       <div className="p-5">
         <h2 id="ci-title" className="title text-[46px]">{checkIns} {checkIns === 1 ? 'Check-In' : 'Check-Ins'}</h2>
         <p className="mt-2">{checkedInToday ? "You're checked in for today." : 'Finish a lesson, a shift or a mission to check in today.'}{CHECK_IN_MODE === 'daily' && ' Miss a day and the count starts over.'}</p>

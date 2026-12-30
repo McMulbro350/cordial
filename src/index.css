@@ -28,28 +28,21 @@ button { cursor: pointer; }
 @utility quote { font-family: var(--font-title); font-style: italic; font-weight: 500; line-height: 1.16; }
 @utility meta { font-size: 13px; font-weight: 700; line-height: 1.35; letter-spacing: 0.055em; text-transform: uppercase; }
 
-/* Felt. `felt` is the fibre, `patch` is a cut piece of it, `stitch` sews it down. */
+/* One rule for the whole app: characters, badges and seals are felt; rooms are
+   painted; everything else is printed paper and ink. `ink` is the paper grain. */
+@utility ink { background-image: url('./art/paper.png'); background-size: 200px; }
 @utility felt { background-image: url('./art/felt.png'); background-size: 170px; }
-@utility patch {
-  background-image: url('./art/felt.png'); background-size: 170px; border-radius: 13px;
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.28), inset 0 -2px 0 rgb(20 47 67 / 0.16), 0 2px 0 rgb(20 47 67 / 0.3);
-}
-@utility stitch {
-  position: relative;
-  &::after { content: ''; position: absolute; inset: 5px; border: 1.5px dashed currentColor; opacity: 0.42; border-radius: 9px; pointer-events: none; }
-}
+@utility card { background-image: url('./art/paper.png'); background-size: 200px; border: 1.5px solid var(--color-navy); border-radius: 3px; }
 @utility dots { border: 0 dotted currentColor; border-top-width: 3px; border-color: color-mix(in srgb, currentColor 60%, transparent); }
 @utility gutter { padding-left: 16px; padding-right: 16px; }
 @utility sides { padding-left: max(8px, env(safe-area-inset-left, 0px)); padding-right: max(8px, env(safe-area-inset-right, 0px)); }
 
 @utility press {
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.28), 2px 3px 0 var(--color-navy) !important;
+  box-shadow: 3px 3px 0 var(--color-navy);
   transition: transform 80ms, box-shadow 80ms;
-  &:active:not(:disabled) { transform: translate(2px, 3px); box-shadow: inset 0 3px 5px rgb(20 47 67 / 0.4), 0 0 0 var(--color-navy) !important; }
+  &:hover:not(:disabled) { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--color-navy); }
+  &:active:not(:disabled) { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--color-navy); }
 }
-
-/* Finer fibre on pale felt, so text stays easy to read */
-.felt:not([class*='bg-']), :is(.felt, .patch):is(.bg-cream, .bg-leaf, .bg-paper) { background-image: url('./art/felt-light.png'); }
 
 /* Idle sprites. Four 160ms frames, then a rest on frame 1, so a guest blinks now
    and then instead of nonstop. For a continuous 640ms loop, use
@@ -57,7 +50,7 @@ button { cursor: pointer; }
 .sprite-box { container-type: size; display: grid; place-items: end center; }
 .sprite { display: block; position: relative; aspect-ratio: 462 / 726; width: min(100cqw, 100cqh * 462 / 726); transform-origin: 50% 100%; }
 .sprite-strip { display: block; width: 100%; height: 100%; background-size: 400% 100%; background-repeat: no-repeat; background-position: 0 0; }
-.sprite::before { content: ''; position: absolute; left: 14%; right: 14%; bottom: -1.2%; height: 4.5%; border-radius: 50%; background: rgb(20 47 67 / 0.3); }
+.sprite::before { content: ''; position: absolute; left: 6%; right: 6%; bottom: -3%; height: 8%; border-radius: 50%; background: radial-gradient(closest-side, rgb(40 20 16 / 0.7), rgb(40 20 16 / 0.4) 55%, transparent); }
 .sprite-strip { position: relative; }
 .sprite-play { animation: idle-blink var(--idle, 4s) step-end infinite; }
 .sprite-blink { animation: idle-plain var(--blink, 3.2s) step-end infinite; }
@@ -73,3 +66,10 @@ button { cursor: pointer; }
 .pop { animation: pop 200ms ease-out both; transform-origin: 50% 100%; }
 @media (prefers-reduced-motion: reduce) { .stamped { animation: none; transform: rotate(-6deg); } .pop, .sprite-play, .sprite-blink, .sprite-blink { animation: idle-plain var(--blink, 3.2s) step-end infinite; }
 .sprite-bob { animation: none; } * { transition: none !important; } }
+
+/* The stage: a painted room set back behind the figure. */
+.stage { position: relative; overflow: hidden; background: #b9ac90; }
+.stage-room { position: absolute; inset: 0; filter: saturate(0.92) contrast(0.92) brightness(1.03); }
+.stage-room img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+.stage-haze { position: absolute; inset: 0; background: radial-gradient(ellipse 46% 62% at 50% 52%, rgb(250 243 226 / 0.55), rgb(250 243 226 / 0.2) 60%, transparent), linear-gradient(rgb(244 236 216 / 0.2), rgb(244 236 216 / 0.06)); }
+.stage::after { content: ''; position: absolute; inset: 0; pointer-events: none; box-shadow: inset 0 0 0 1.5px var(--color-navy), inset 0 14px 26px -12px rgb(40 24 20 / 0.5); }

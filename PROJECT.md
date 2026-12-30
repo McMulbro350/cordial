@@ -11,7 +11,8 @@ Win Friends and Influence People*. It should be good enough to open every day.
 
 - **Handbook:** 30 short lessons, one per principle.
 - **Guests:** story episodes ("shifts") at The Grand Cordial hotel. The player picks
-  replies, and each guest's standing moves between guarded, neutral and warm.
+  replies, and each guest's standing moves between guarded, neutral and warm. Acts open in
+  order, and the finale waits for every other shift.
 - **Missions:** small tasks to do with real people.
 - **Check-Ins:** a daily streak. The first thing finished each day counts, and a
   missed day resets it.
@@ -21,6 +22,7 @@ Win Friends and Influence People*. It should be good enough to open every day.
 - App built and working: 30 lessons, 16 shifts (four per act), 9 missions, saved progress.
 - Animated art in place for Barnaby, Arthur (calm and annoyed) and Evelyn. Maya, Julian
   and Leo have stitched badges.
+- Painted rooms in place for the lobby, breakfast room, hallway and ballroom.
 - Every choice has three replies: one strong, one flat, one that backfires.
 - Every lesson has a single multiple-choice question. The app also supports
   "tap the phrase" and "build the sentence".

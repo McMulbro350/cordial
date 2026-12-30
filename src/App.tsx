@@ -22,7 +22,7 @@ export function App() {
   const { Screen } = TABS.find((t) => t.id === tab)!;
 
   return (
-    <div className="felt sides flex h-full flex-col bg-teal">
+    <div className="ink sides flex h-full flex-col bg-teal">
       <header className="shrink-0 px-2 pb-1.5 pt-[calc(env(safe-area-inset-top,0px)+6px)] text-leaf">
         <div className="mx-auto flex max-w-5xl items-center justify-between gap-3">
           <p className="title pb-1 text-[42px] italic leading-none">Cordial</p>
@@ -31,7 +31,7 @@ export function App() {
           </button>
         </div>
       </header>
-      <main ref={main} className="felt min-h-0 flex-1 overflow-y-auto overflow-x-hidden rounded-[14px] bg-cream">
+      <main ref={main} className="ink min-h-0 flex-1 overflow-y-auto overflow-x-hidden rounded-[4px] bg-cream">
         {contentProblems.length > 0 && (
           <div role="alert" className="gutter bg-berry py-3 text-leaf"><strong>Some content files need fixing. They're hidden until then.</strong><ul>{contentProblems.map((p) => <li key={p}>{p}</li>)}</ul></div>
         )}
@@ -43,7 +43,7 @@ export function App() {
             const on = tab === t.id;
             return (
               <button key={t.id} type="button" aria-current={on ? 'page' : undefined} onClick={() => setTab(t.id)}
-                className={`stitch flex min-h-[62px] flex-col items-center justify-center gap-0.5 rounded-[13px] ${on ? 'felt bg-cream text-berry shadow-[inset_0_3px_4px_rgb(20_47_67/0.35)]' : 'after:hidden'}`}>
+                className={`flex min-h-[62px] flex-col items-center justify-center gap-0.5 rounded-[4px] ${on ? 'felt bg-cream text-berry shadow-[inset_0_3px_4px_rgb(20_47_67/0.35)]' : ''}`}>
                 <Icon name={t.icon} size={25} /><span className="meta">{t.label}</span>
               </button>
             );

@@ -6,7 +6,7 @@ import { Button, Stamp, blockLook } from './ui';
 export function Finish({ title, line, isNew, note, onDone, onReplay }: { title: string; line: string; isNew: boolean; note?: string; onDone: () => void; onReplay?: () => void }) {
   const { checkIns } = useProgress();
   return (
-    <div className="felt flex flex-1 flex-col overflow-y-auto">
+    <div className="ink flex flex-1 flex-col overflow-y-auto">
       <div className="mx-auto flex w-full max-w-lg flex-1 flex-col items-center justify-center px-4 py-7 text-center">
         <Stamp size={176} ring="THE GRAND CORDIAL ★ CHECKED IN ★ " className="stamped"><span className="block text-[58px]">{checkIns}</span></Stamp>
         <h2 className="title mt-5 text-[50px]">{title}</h2>

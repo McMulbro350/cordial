@@ -6,9 +6,9 @@ import { blockLook } from './ui';
 export const Greeting = ({ line, foot, pose, children }: { line: string; foot: string; pose: Pose; children?: ReactNode }) => {
   const lines = line.split('\n');
   return (
-    <section className="felt rounded-[18px] bg-teal p-[7px] shadow-[0_2px_0_rgb(20_47_67/0.35)]">
-      <div className="relative overflow-hidden rounded-[12px] bg-leaf">
-        <div className="felt flex min-h-[228px] flex-col justify-center py-5 pl-4 pr-[42%] sm:min-h-[300px] sm:pl-10">
+    <section className="ink rounded-[5px] bg-teal p-[7px] shadow-[0_2px_0_rgb(20_47_67/0.35)]">
+      <div className="relative overflow-hidden rounded-[2px] bg-leaf">
+        <div className="ink flex min-h-[228px] flex-col justify-center py-5 pl-4 pr-[42%] sm:min-h-[300px] sm:pl-10">
           <h1 aria-label={lines.join(' ')}>
             {lines.map((l, i) => (
               <span key={l} className="block w-fit min-w-full">
