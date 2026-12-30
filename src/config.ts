@@ -25,4 +25,5 @@ export const IDLE_DEFAULT = { frame: 160, tilt: 0.5 };
 export const IDLE: Partial<Record<GuestId | 'barnaby', typeof IDLE_DEFAULT>> = {
   arthur: { frame: 160, tilt: 0.5 },
   evelyn: { frame: 150, tilt: 0.4 },
+  barnaby: { frame: 170, tilt: 0.4 },
 };

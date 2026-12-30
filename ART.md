@@ -12,8 +12,7 @@ Palette: cream `#F4EFE6`, teal `#176B6D`, navy `#142F43`, wine `#9B234E`, brass 
 
 - `art/reference/barnaby-concept-sheet.webp` and `guests-concept-sheet.webp`: concept
   sheets. They set the look and are **not** to be cut up for use in the app.
-- `art/reference/arthur-idle-strip.webp` and `evelyn-idle-strip.webp`: approved,
-  finished art. Match these.
+- The `*-strip.webp` files in `art/reference/`: finished art. Match these.
 
 ## Idle strip format
 
@@ -29,9 +28,9 @@ Claude removes the background, lines up the frames and names the files.
 
 | Character | Idle | Annoyed | Surprised |
 | --- | --- | --- | --- |
-| Arthur | Done | Next | Needed |
-| Evelyn | Done | Needed | Needed |
-| Barnaby | Next | | |
-| Maya | Needed | Needed | Needed |
-| Julian | Needed | Needed | Needed |
-| Leo | Needed | Needed | Needed |
+| Arthur | Done | Done | Needed |
+| Evelyn | Done | Next | Needed |
+| Barnaby | Done | | |
+| Maya | Next | Needed | Needed |
+| Julian | Next | Needed | Needed |
+| Leo | Next | Needed | Needed |

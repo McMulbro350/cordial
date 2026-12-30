@@ -1,0 +1,108 @@
+{
+  "id": "act3-04-maya",
+  "act": 3,
+  "order": 4,
+  "title": "Toast without a script",
+  "guest": "maya",
+  "backdrop": "ballroom",
+  "time": "4:05 PM",
+  "minutes": 2,
+  "principle": "their-idea",
+  "openingExpression": "neutral",
+  "start": "intro",
+  "nodes": {
+    "intro": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "neutral",
+      "text": "The host asked for a quick toast after the flood reroute, and I'm blanking.",
+      "next": "intro-choice"
+    },
+    "intro-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "You already know the story—what line hits?",
+          "moodDelta": 1,
+          "next": "intro-reply-1"
+        },
+        {
+          "text": "Read a generic quote about resilience.",
+          "moodDelta": 0,
+          "next": "intro-reply-2"
+        },
+        {
+          "text": "Skip the toast so you can't stumble.",
+          "moodDelta": -1,
+          "next": "intro-reply-3"
+        }
+      ]
+    },
+    "intro-reply-1": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "warm",
+      "text": "A detour still gets everyone to the table.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-2": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "neutral",
+      "text": "A little canned, though it fills ten seconds.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-3": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "annoyed",
+      "text": "Cutting the toast makes the flood look worse.",
+      "next": "beat2-choice"
+    },
+    "beat2-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "If you open with that line, it's all yours.",
+          "moodDelta": 1,
+          "next": "beat2-reply-1"
+        },
+        {
+          "text": "Let me write the whole speech for you.",
+          "moodDelta": -1,
+          "next": "beat2-reply-2"
+        },
+        {
+          "text": "Keep it under thirty seconds.",
+          "moodDelta": 0,
+          "next": "beat2-reply-3"
+        }
+      ]
+    },
+    "beat2-reply-1": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "warm",
+      "text": "Yes—raise a glass to the new room and go.",
+      "next": "end"
+    },
+    "beat2-reply-2": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "annoyed",
+      "text": "I can't speak words that don't sound like me.",
+      "next": "end"
+    },
+    "beat2-reply-3": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "neutral",
+      "text": "Short is safe, at least.",
+      "next": "end"
+    },
+    "end": {
+      "type": "end"
+    }
+  },
+  "takeaway": "Plant the spark, then let the planner claim the words."
+}

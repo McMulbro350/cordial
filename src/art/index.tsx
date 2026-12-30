@@ -6,6 +6,7 @@
  *   guests/<id>-guarded.png    optional, Guest Ledger only
  *   guests/barnaby-<pose>.png  neutral, surprised, warm, delighted, hero, clipboard
  *   guests/<id>-idle.png       4-frame idle strip, 1848 x 726 (four 462 x 726 cells)
+ *   guests/<id>-<mood>-idle.png  same strip format, for one mood (annoyed, surprised)
  *   backdrops/<id>.png         lobby, breakfast, hallway, ballroom, kitchen (4:3)
  * A guest's idle strip plays in full for neutral and warm. For any other mood
  * without its own file, it keeps moving with a plain blink (frames 1 and 2 only).
@@ -30,7 +31,17 @@ export function characterArt(id: CharacterId, pose: Pose = 'neutral'): string | 
   return byName[`guests/${id}-${pose}`] ?? (pose === 'guarded' ? byName[`guests/${id}-annoyed`] : undefined) ?? byName[`guests/${id}-neutral`];
 }
 
-const idleStrip = (id: CharacterId): string | undefined => byName[`guests/${id}-idle`];
+/** Moods where the happy third frame fits. */
+const CALM: readonly (Pose | undefined)[] = [undefined, 'neutral', 'warm', 'delighted', 'hero', 'clipboard'];
+
+/** The strip for a pose: its own if there is one, otherwise the everyday idle. */
+function stripFor(id: CharacterId, pose?: Pose): { src: string; full: boolean } | undefined {
+  const mood = pose === 'guarded' ? 'annoyed' : pose;
+  const own = byName[`guests/${id}-${mood}-idle`];
+  if (own) return { src: own, full: true };
+  const idle = byName[`guests/${id}-idle`];
+  return idle ? { src: idle, full: CALM.includes(pose) } : undefined;
+}
 
 /** One frame is 4% of the full idle and 5% of the plain blink. */
 const timing = (id: CharacterId) => {
@@ -56,27 +67,32 @@ export function Backdrop({ id }: { id: BackdropId }) {
 
 /** Whole character, feet on the bottom edge. Give it a sized parent. */
 export function Figure({ id, pose, className = '' }: { id: CharacterId; pose?: Pose; className?: string }) {
-  const strip = idleStrip(id);
-  const own = byName[`guests/${id}-${pose ?? 'neutral'}`];
-  const calm = !pose || pose === 'neutral' || pose === 'warm';
-  if (strip && (!own || pose === 'neutral' || !pose)) return <IdleSprite id={id} src={strip} happy={calm} className={className} />;
+  const strip = stripFor(id, pose);
+  const still = byName[`guests/${id}-${pose ?? 'neutral'}`];
+  if (strip && (!still || pose === 'neutral' || !pose)) return <IdleSprite id={id} src={strip.src} happy={strip.full} className={className} />;
   const src = characterArt(id, pose);
   if (src) return <img src={src} alt="" className={`object-contain object-bottom drop-shadow-[0_3px_0_rgb(20_47_67/0.25)] ${className}`} />;
   return <span className={`grid place-items-center ${className}`}><span className="block aspect-square max-h-[74%] w-full max-w-[300px]"><FeltBadge id={id} /></span></span>;
 }
+
+/** Head and shoulders, cut off by the bottom of its box. */
+export const Bust = ({ id, pose, className = '' }: { id: CharacterId; pose?: Pose; className?: string }) =>
+  characterArt(id, pose) || stripFor(id, pose)
+    ? <span className={`block overflow-hidden ${/\babsolute\b/.test(className) ? '' : 'relative'} ${className}`}><Figure id={id} pose={pose} className="absolute! -inset-x-[10%] -top-[22%] h-[158%]" /></span>
+    : <Figure id={id} pose={pose} className={className} />;
 
 const GROUND: Record<CharacterId, string> = { arthur: '#D9B36A', evelyn: '#8FB7B2', maya: '#E3C78F', julian: '#7FA9A4', leo: '#176B6D', barnaby: '#E3C078' };
 
 /** Head and shoulders sewn into a round felt medallion. */
 export function Medallion({ id, pose, size }: { id: CharacterId; pose?: Pose; size: number }) {
   const src = characterArt(id, pose);
-  const strip = idleStrip(id);
+  const strip = stripFor(id, pose);
   if (!src && !strip) return <span className="block shrink-0" style={{ width: size, height: size }}><FeltBadge id={id} /></span>;
   return (
     <span className="felt relative block shrink-0 rounded-full shadow-[0_2px_0_rgb(20_47_67/0.35)]" style={{ width: size, height: size, backgroundColor: GROUND[id] }}>
       <span className="absolute inset-[7%] rounded-full border-2 border-dashed border-leaf/85" />
       <span className="absolute inset-0 overflow-hidden rounded-full">{src ? <img src={src} alt="" className="absolute left-[4%] top-[9%] w-[92%] max-w-none" />
-        : <span className={`sprite-strip absolute! left-[5%] top-0 h-auto! w-[94%]! aspect-[462/726] ${pose === 'guarded' ? 'sprite-blink' : 'sprite-play'}`} style={{ ...timing(id), backgroundImage: `url(${strip})` }} />}</span>
+        : <span className={`sprite-strip absolute! left-[5%] top-0 h-auto! w-[94%]! aspect-[462/726] ${strip!.full ? 'sprite-play' : 'sprite-blink'}`} style={{ ...timing(id), backgroundImage: `url(${strip!.src})` }} />}</span>
     </span>
   );
 }

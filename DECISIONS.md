@@ -4,6 +4,8 @@ Newest first. Add the date, the decision, who made it and why.
 
 | Date | Decision | By | Why |
 | --- | --- | --- | --- |
+| 2026-12-30 | Claude carries briefs and results between the AIs in the owner's browser | Owner | The owner wants to decide how the game works, not handle files |
+| 2026-12-30 | The strongest reply is worth 1 point everywhere | Claude | Keeps new shifts in balance with the first ten |
 | 2026-12-30 | Tasks live in `TASKS.md`, not GitHub issues | Claude | Every AI can read a file, and it needs no extra permissions |
 | 2026-12-30 | This repository is the shared hub for Claude, Gemini and ChatGPT | Owner | Ends copying context between chats, at no cost |
 | 2026-12-30 | Warm standing needs 2 points | Claude | At 3, Maya could never reach it |

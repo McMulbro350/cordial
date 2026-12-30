@@ -1,0 +1,108 @@
+{
+  "id": "act2-04-arthur",
+  "act": 2,
+  "order": 4,
+  "title": "The corner table",
+  "guest": "arthur",
+  "backdrop": "breakfast",
+  "time": "10:15 AM",
+  "minutes": 2,
+  "principle": "sympathize",
+  "openingExpression": "neutral",
+  "start": "intro",
+  "nodes": {
+    "intro": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "neutral",
+      "text": "Someone put a tour group at the corner table. She and I sat there every Saturday.",
+      "next": "intro-choice"
+    },
+    "intro-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "I can see why that spot means so much to you.",
+          "moodDelta": 1,
+          "next": "intro-reply-1"
+        },
+        {
+          "text": "It's just a table by the window, Arthur.",
+          "moodDelta": -1,
+          "next": "intro-reply-2"
+        },
+        {
+          "text": "Breakfast gets busy on Saturdays.",
+          "moodDelta": 0,
+          "next": "intro-reply-3"
+        }
+      ]
+    },
+    "intro-reply-1": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "warm",
+      "text": "She always picked the crispest corner roll.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-2": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "annoyed",
+      "text": "Easy for you to say when you're twenty.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-3": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "neutral",
+      "text": "Busy doesn't erase twenty years of habit.",
+      "next": "beat2-choice"
+    },
+    "beat2-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Wanting that quiet ritual makes total sense.",
+          "moodDelta": 1,
+          "next": "beat2-reply-1"
+        },
+        {
+          "text": "Stop dwelling on it and order eggs.",
+          "moodDelta": -1,
+          "next": "beat2-reply-2"
+        },
+        {
+          "text": "The center booth is open right now.",
+          "moodDelta": 0,
+          "next": "beat2-reply-3"
+        }
+      ]
+    },
+    "beat2-reply-1": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "warm",
+      "text": "Thank you. Let's save the alcove for tomorrow.",
+      "next": "end"
+    },
+    "beat2-reply-2": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "annoyed",
+      "text": "I'll take my coffee in the room.",
+      "next": "end"
+    },
+    "beat2-reply-3": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "neutral",
+      "text": "Too loud in the middle. Maybe later.",
+      "next": "end"
+    },
+    "end": {
+      "type": "end"
+    }
+  },
+  "takeaway": "Honor a guest's longing before you try to rearrange their morning."
+}

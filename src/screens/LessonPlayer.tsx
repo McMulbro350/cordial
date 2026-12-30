@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Figure } from '../art';
+import { Bust } from '../art';
 import { Finish } from '../components/Finish';
 import { Overlay } from '../components/Overlay';
 import { Button, blockLook } from '../components/ui';
@@ -91,7 +91,7 @@ export function LessonPlayer({ lesson, onClose }: { lesson: HandbookLesson; onCl
                     <p className="meta">Principle {principles.findIndex((p) => p.id === lesson.principle) + 1}</p>
                     <hr className="dots my-3 mr-[116px]" />
                     <h2 className={`title pr-[112px] ${lesson.title.length > 42 ? 'text-[29px]' : 'text-[38px]'}`}>{lesson.title}</h2>
-                    <Figure id="barnaby" pose="neutral" className="absolute bottom-0 right-2 h-[140px] w-[112px]" />
+                    <Bust id="barnaby" pose="neutral" className="absolute bottom-0 right-1.5 h-[132px] w-[106px]" />
                   </header>
                   <div className="felt px-4 pb-3 pt-4">
                     <p className="quote text-[27px]">{lesson.summary.lead}</p>
@@ -111,7 +111,7 @@ export function LessonPlayer({ lesson, onClose }: { lesson: HandbookLesson; onCl
           {(step === 0 || result) && (
             <footer className={`gutter felt shrink-0 pb-5 pt-4 ${!result ? 'bg-paper' : result.ok ? 'bg-teal text-leaf' : 'bg-berry text-leaf'}`}>
               <div className="mx-auto max-w-xl" aria-live="polite">
-                {result && <div className="mb-4 flex items-end gap-3"><Figure id="barnaby" pose={result.ok ? 'delighted' : 'surprised'} className="-mt-10 h-[112px] w-[90px] shrink-0" />
+                {result && <div className="mb-4 flex items-end gap-3"><Bust id="barnaby" pose={result.ok ? 'delighted' : 'surprised'} className="-mt-10 h-[112px] w-[90px] shrink-0" />
                   <p className="min-w-0"><strong className="quote block text-[26px]">{(result.ok ? barnaby.correct : barnaby.incorrect)[step % 2]}</strong>{result.text}</p></div>}
                 {result && !result.ok
                   ? <Button tone="leaf" className="w-full" onClick={() => { setResult(null); setAttempt(attempt + 1); }}>Try again</Button>

@@ -30,6 +30,11 @@
           "text": "The laundry team must be backed up.",
           "moodDelta": -1,
           "next": "intro-reply-2"
+        },
+        {
+          "text": "I'll check the request queue and see where it stalled.",
+          "moodDelta": 0,
+          "next": "intro-reply-3"
         }
       ]
     },
@@ -54,6 +59,16 @@
           "text": "Anything else to make your prep easier before 3 PM?",
           "moodDelta": 1,
           "next": "beat2-reply-1"
+        },
+        {
+          "text": "I'll text you once the linens are at your door.",
+          "moodDelta": 0,
+          "next": "beat2-reply-2"
+        },
+        {
+          "text": "You're lucky we even had spares left today.",
+          "moodDelta": -1,
+          "next": "beat2-reply-3"
         }
       ]
     },
@@ -62,6 +77,27 @@
       "speaker": "evelyn",
       "expression": "warm",
       "text": "No, you've got it handled.",
+      "next": "end"
+    },
+    "intro-reply-3": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "neutral",
+      "text": "Please do. My call starts in twenty minutes.",
+      "next": "beat2-choice"
+    },
+    "beat2-reply-2": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "neutral",
+      "text": "Fine. Just make sure it's before the call.",
+      "next": "end"
+    },
+    "beat2-reply-3": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "annoyed",
+      "text": "I'm paying for the suite, not a favor.",
       "next": "end"
     },
     "end": {

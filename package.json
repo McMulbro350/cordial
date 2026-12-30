@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "import": "tsx scripts/import-pack.ts",
+    "add-replies": "tsx scripts/add-replies.ts",
     "check": "tsx scripts/check-content.ts",
     "build": "npm run check && tsc --noEmit && vite build",
     "preview": "vite preview"

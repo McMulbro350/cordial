@@ -1,0 +1,108 @@
+{
+  "id": "act3-03-evelyn",
+  "act": 3,
+  "order": 2,
+  "title": "Elevator detour",
+  "guest": "evelyn",
+  "backdrop": "hallway",
+  "time": "2:20 PM",
+  "minutes": 2,
+  "principle": "their-view",
+  "openingExpression": "annoyed",
+  "start": "intro",
+  "nodes": {
+    "intro": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "annoyed",
+      "text": "Service carts blocking the lift again? My deck has to be locked in twenty minutes.",
+      "next": "intro-choice"
+    },
+    "intro-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "When you're twenty minutes from locking a deck, a stalled lift is a disaster.",
+          "moodDelta": 1,
+          "next": "intro-reply-1"
+        },
+        {
+          "text": "You still have plenty of time to walk.",
+          "moodDelta": -1,
+          "next": "intro-reply-2"
+        },
+        {
+          "text": "Maintenance is fixing it this afternoon.",
+          "moodDelta": 0,
+          "next": "intro-reply-3"
+        }
+      ]
+    },
+    "intro-reply-1": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "surprised",
+      "text": "Finally someone who reads a countdown.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-2": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "annoyed",
+      "text": "Don't tell me how fast my pitch moves.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-3": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "neutral",
+      "text": "This afternoon doesn't help my two-thirty.",
+      "next": "beat2-choice"
+    },
+    "beat2-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "If you need quiet Wi-Fi first, use the parlor.",
+          "moodDelta": 1,
+          "next": "beat2-reply-1"
+        },
+        {
+          "text": "Just take the stairs like everyone else.",
+          "moodDelta": -1,
+          "next": "beat2-reply-2"
+        },
+        {
+          "text": "I can hold your garment bag here.",
+          "moodDelta": 0,
+          "next": "beat2-reply-3"
+        }
+      ]
+    },
+    "beat2-reply-1": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "warm",
+      "text": "Smart call. Send my slides up when it clears.",
+      "next": "end"
+    },
+    "beat2-reply-2": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "annoyed",
+      "text": "I'm noting this delay for my team.",
+      "next": "end"
+    },
+    "beat2-reply-3": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "neutral",
+      "text": "Fine, just don't crush the lapels.",
+      "next": "end"
+    },
+    "end": {
+      "type": "end"
+    }
+  },
+  "takeaway": "Step inside the guest's deadline before offering a shortcut."
+}

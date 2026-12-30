@@ -1,4 +1,4 @@
-import { Figure } from '../art';
+import { Bust } from '../art';
 import { useProgress } from '../state/progress';
 import { Button, Stamp, blockLook } from './ui';
 
@@ -16,7 +16,7 @@ export function Finish({ title, line, isNew, note, onDone, onReplay }: { title: 
       </div>
       <div className={`${blockLook('berry')} shrink-0`}>
         <div className="mx-auto max-w-lg px-4 pb-5">
-          <div className="flex items-end gap-4"><Figure id="barnaby" pose="delighted" className="-mt-8 h-[132px] w-[106px] shrink-0" /><p className="quote min-w-0 self-center py-4 text-[26px]">“{line}”</p></div>
+          <div className="flex items-end gap-4"><Bust id="barnaby" pose="delighted" className="-mt-8 h-[132px] w-[106px] shrink-0" /><p className="quote min-w-0 self-center py-4 text-[26px]">“{line}”</p></div>
           <hr className="dots mb-5" />
           <div className="grid gap-4"><Button tone="brass" onClick={onDone}>Done</Button>{onReplay && <Button tone="leaf" onClick={onReplay}>Play again</Button>}</div>
         </div>

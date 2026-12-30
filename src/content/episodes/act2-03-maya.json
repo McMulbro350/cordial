@@ -1,0 +1,108 @@
+{
+  "id": "act2-03-maya",
+  "act": 2,
+  "order": 3,
+  "title": "Seating chart panic",
+  "guest": "maya",
+  "backdrop": "ballroom",
+  "time": "9:40 AM",
+  "minutes": 2,
+  "principle": "ask-dont-order",
+  "openingExpression": "annoyed",
+  "start": "intro",
+  "nodes": {
+    "intro": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "annoyed",
+      "text": "Six extra guests just RSVP'd for tonight's wedding dinner, and this room feels half-built.",
+      "next": "intro-choice"
+    },
+    "intro-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Which table has room for two more chairs?",
+          "moodDelta": 1,
+          "next": "intro-reply-1"
+        },
+        {
+          "text": "Move the front table back and add a side row.",
+          "moodDelta": -1,
+          "next": "intro-reply-2"
+        },
+        {
+          "text": "We can set up folding chairs if needed.",
+          "moodDelta": 0,
+          "next": "intro-reply-3"
+        }
+      ]
+    },
+    "intro-reply-1": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "surprised",
+      "text": "Oh, table four still has a gap by the pillar.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-2": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "annoyed",
+      "text": "Don't bark orders at me—I'm running this room.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-3": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "neutral",
+      "text": "Folding chairs might look rushed for tonight.",
+      "next": "beat2-choice"
+    },
+    "beat2-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Do you want to split them or add one round?",
+          "moodDelta": 1,
+          "next": "beat2-reply-1"
+        },
+        {
+          "text": "Just tell me where the linens go.",
+          "moodDelta": 0,
+          "next": "beat2-reply-2"
+        },
+        {
+          "text": "Put them near the kitchen door and finish.",
+          "moodDelta": -1,
+          "next": "beat2-reply-3"
+        }
+      ]
+    },
+    "beat2-reply-1": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "warm",
+      "text": "One small round by the candles keeps the flow.",
+      "next": "end"
+    },
+    "beat2-reply-2": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "neutral",
+      "text": "On the sideboard for now, I suppose.",
+      "next": "end"
+    },
+    "beat2-reply-3": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "annoyed",
+      "text": "Nobody wants to dine beside swinging doors.",
+      "next": "end"
+    },
+    "end": {
+      "type": "end"
+    }
+  },
+  "takeaway": "A well-placed question gives a stressed planner room to breathe and lead."
+}

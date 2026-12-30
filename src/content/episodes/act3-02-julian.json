@@ -1,7 +1,7 @@
 {
   "id": "act3-02-julian",
   "act": 3,
-  "order": 2,
+  "order": 3,
   "title": "Peeling paint",
   "guest": "julian",
   "backdrop": "lobby",
@@ -30,6 +30,11 @@
           "text": "Please don't put that in your article.",
           "moodDelta": -1,
           "next": "intro-reply-2"
+        },
+        {
+          "text": "Maintenance has it on the list for next quarter.",
+          "moodDelta": 0,
+          "next": "intro-reply-3"
         }
       ]
     },
@@ -54,6 +59,16 @@
           "text": "Stick around for tonight's dinner—you'll see why guests keep coming back.",
           "moodDelta": 1,
           "next": "beat2-reply-1"
+        },
+        {
+          "text": "Dining room opens at six if you want a seat.",
+          "moodDelta": 0,
+          "next": "beat2-reply-2"
+        },
+        {
+          "text": "Maybe skip the hallway photos if you're feeling harsh.",
+          "moodDelta": -1,
+          "next": "beat2-reply-3"
         }
       ]
     },
@@ -62,6 +77,27 @@
       "speaker": "julian",
       "expression": "warm",
       "text": "Challenge accepted.",
+      "next": "end"
+    },
+    "intro-reply-3": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "neutral",
+      "text": "Every old hotel has a list like that.",
+      "next": "beat2-choice"
+    },
+    "beat2-reply-2": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "neutral",
+      "text": "I'll wander down once I sort these notes.",
+      "next": "end"
+    },
+    "beat2-reply-3": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "annoyed",
+      "text": "I photograph what's in front of me.",
       "next": "end"
     },
     "end": {

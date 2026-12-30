@@ -99,7 +99,7 @@ export interface LineNode {
 
 export interface ChoiceOption {
   text: string;
-  /** Usually -1, 0, +1 or +2. */
+  /** -1, 0 or +1. */
   moodDelta: number;
   next: string;
 }

@@ -1,0 +1,108 @@
+{
+  "id": "act4-04-evelyn",
+  "act": 4,
+  "order": 3,
+  "title": "Checkout car swap",
+  "guest": "evelyn",
+  "backdrop": "lobby",
+  "time": "10:50 AM",
+  "minutes": 2,
+  "principle": "begin-friendly",
+  "openingExpression": "neutral",
+  "start": "intro",
+  "nodes": {
+    "intro": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "neutral",
+      "text": "My flight got bumped up, and the town car hasn't pulled into the drive.",
+      "next": "intro-choice"
+    },
+    "intro-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Good morning, Ms. Vance—glad we caught you.",
+          "moodDelta": 1,
+          "next": "intro-reply-1"
+        },
+        {
+          "text": "You didn't update your departure time.",
+          "moodDelta": -1,
+          "next": "intro-reply-2"
+        },
+        {
+          "text": "Checkout is at noon, so we're checking.",
+          "moodDelta": 0,
+          "next": "intro-reply-3"
+        }
+      ]
+    },
+    "intro-reply-1": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "warm",
+      "text": "Morning. At least someone's smiling.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-2": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "annoyed",
+      "text": "I'm not here for a lecture at checkout.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-3": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "neutral",
+      "text": "Let me know when dispatch answers.",
+      "next": "beat2-choice"
+    },
+    "beat2-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "I know you're rushing—the house car is pulled up and ready for you.",
+          "moodDelta": 1,
+          "next": "beat2-reply-1"
+        },
+        {
+          "text": "Take a cab from the corner if it's late.",
+          "moodDelta": -1,
+          "next": "beat2-reply-2"
+        },
+        {
+          "text": "Your folio is already settled.",
+          "moodDelta": 0,
+          "next": "beat2-reply-3"
+        }
+      ]
+    },
+    "beat2-reply-1": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "warm",
+      "text": "Best send-off all weekend. Thank you.",
+      "next": "end"
+    },
+    "beat2-reply-2": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "annoyed",
+      "text": "Unbelievable. Send the final receipt.",
+      "next": "end"
+    },
+    "beat2-reply-3": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "neutral",
+      "text": "Good. Let's load the trunk.",
+      "next": "end"
+    },
+    "end": {
+      "type": "end"
+    }
+  },
+  "takeaway": "Open with warmth even when a guest's clock is running out."
+}

@@ -71,6 +71,11 @@
           "text": "Tell me—is it the morning light in 214 you love most?",
           "moodDelta": 1,
           "next": "beat2-reply-2"
+        },
+        {
+          "text": "Room 214 is being prepped now, Mr. Pendelton.",
+          "moodDelta": 0,
+          "next": "beat2-reply-3"
         }
       ]
     },
@@ -86,6 +91,13 @@
       "speaker": "arthur",
       "expression": "warm",
       "text": "Ha! Yes. That window gets the best sun.",
+      "next": "end"
+    },
+    "beat2-reply-3": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "neutral",
+      "text": "Fair enough. Let me know when it's ready.",
       "next": "end"
     },
     "end": {

@@ -18,9 +18,10 @@ Win Friends and Influence People*. It should be good enough to open every day.
 
 ## Where things stand
 
-- App built and working: 30 lessons, 10 shifts, 9 missions, saved progress.
-- Animated art in place for Arthur and Evelyn. Everyone else has a stitched badge.
-- 16 of the 20 reply choices have fewer than three options.
+- App built and working: 30 lessons, 16 shifts (four per act), 9 missions, saved progress.
+- Animated art in place for Barnaby, Arthur (calm and annoyed) and Evelyn. Maya, Julian
+  and Leo have stitched badges.
+- Every choice has three replies: one strong, one flat, one that backfires.
 - Every lesson has a single multiple-choice question. The app also supports
   "tap the phrase" and "build the sentence".
 
@@ -41,7 +42,9 @@ Win Friends and Influence People*. It should be good enough to open every day.
 2. Its status says where it is: Ready, Working, Needs a decision, or Done.
 3. Gemini and ChatGPT tasks have a matching file in `handoffs/` that contains
    everything they need.
-4. Results come back through `inbox/`. Claude checks them, adds them to the app and
+4. Claude hands briefs over and collects results in the owner's browser, one task at a
+   time, when the owner asks. Results can also be left in `inbox/`.
+5. Claude checks the work, asks for at most two revisions, adds it to the app and
    marks the task done.
 
 ## Rules

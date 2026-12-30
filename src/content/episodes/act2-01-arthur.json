@@ -30,6 +30,11 @@
           "text": "Our new bakery is rated four stars online.",
           "moodDelta": -1,
           "next": "intro-reply-2"
+        },
+        {
+          "text": "Recipes change over the years, though we still bake fresh.",
+          "moodDelta": 0,
+          "next": "intro-reply-3"
         }
       ]
     },
@@ -61,6 +66,16 @@
           "text": "That sounds like a wonderful tradition. I'd love to save you that corner table tomorrow.",
           "moodDelta": 1,
           "next": "beat2-reply-1"
+        },
+        {
+          "text": "The corner table is usually open around seven.",
+          "moodDelta": 0,
+          "next": "beat2-reply-2"
+        },
+        {
+          "text": "We can't really hold tables, it's first-come service.",
+          "moodDelta": -1,
+          "next": "beat2-reply-3"
         }
       ]
     },
@@ -69,6 +84,27 @@
       "speaker": "arthur",
       "expression": "warm",
       "text": "I'd... really appreciate that.",
+      "next": "end"
+    },
+    "intro-reply-3": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "neutral",
+      "text": "Suppose they do. Still miss those almonds.",
+      "next": "beat2"
+    },
+    "beat2-reply-2": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "neutral",
+      "text": "Good to know. I'll see how tomorrow looks.",
+      "next": "end"
+    },
+    "beat2-reply-3": {
+      "type": "line",
+      "speaker": "arthur",
+      "expression": "annoyed",
+      "text": "After twenty-two springs, you'd think I knew that.",
       "next": "end"
     },
     "end": {

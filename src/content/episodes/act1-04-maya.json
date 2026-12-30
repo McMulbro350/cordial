@@ -66,6 +66,16 @@
           "text": "While they drive over, what's one detail that matters most to you first?",
           "moodDelta": 1,
           "next": "beat2-reply-1"
+        },
+        {
+          "text": "We have a backup vase set in storage if needed.",
+          "moodDelta": 0,
+          "next": "beat2-reply-2"
+        },
+        {
+          "text": "At least the guests won't notice until they sit down.",
+          "moodDelta": -1,
+          "next": "beat2-reply-3"
         }
       ]
     },
@@ -74,6 +84,20 @@
       "speaker": "maya",
       "expression": "warm",
       "text": "The head table candles. Definitely.",
+      "next": "end"
+    },
+    "beat2-reply-2": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "neutral",
+      "text": "Okay, keep that in mind while I check the seating chart.",
+      "next": "end"
+    },
+    "beat2-reply-3": {
+      "type": "line",
+      "speaker": "maya",
+      "expression": "annoyed",
+      "text": "That's exactly what I'm trying to prevent.",
       "next": "end"
     },
     "end": {

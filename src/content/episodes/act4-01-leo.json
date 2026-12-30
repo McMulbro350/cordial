@@ -1,7 +1,7 @@
 {
   "id": "act4-01-leo",
   "act": 4,
-  "order": 1,
+  "order": 2,
   "title": "Brunch tags",
   "guest": "leo",
   "backdrop": "kitchen",
@@ -30,6 +30,11 @@
           "text": "You really need to stop forgetting steps.",
           "moodDelta": -1,
           "next": "intro-reply-2"
+        },
+        {
+          "text": "Let's print a quick set and slide them on the tray.",
+          "moodDelta": 0,
+          "next": "intro-reply-3"
         }
       ]
     },
@@ -54,6 +59,16 @@
           "text": "I trust your eye on the pass—you've got this brunch humming.",
           "moodDelta": 1,
           "next": "beat2-reply-1"
+        },
+        {
+          "text": "Just double-check the nuts line before it leaves.",
+          "moodDelta": 0,
+          "next": "beat2-reply-2"
+        },
+        {
+          "text": "Try not to slow down the servers on the way out.",
+          "moodDelta": -1,
+          "next": "beat2-reply-3"
         }
       ]
     },
@@ -62,6 +77,27 @@
       "speaker": "leo",
       "expression": "warm",
       "text": "Watch me nail it.",
+      "next": "end"
+    },
+    "intro-reply-3": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "neutral",
+      "text": "Okay, I'm pulling up the template now.",
+      "next": "beat2-choice"
+    },
+    "beat2-reply-2": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "neutral",
+      "text": "Got it, checking the labels one more time.",
+      "next": "end"
+    },
+    "beat2-reply-3": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "annoyed",
+      "text": "Yeah, I'm moving as fast as I can.",
       "next": "end"
     },
     "end": {

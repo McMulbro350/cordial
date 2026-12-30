@@ -15,9 +15,9 @@ well is the point.
 | Act | When | Shifts so far |
 | --- | --- | --- |
 | 1 | Friday check-in | The wrong key (Arthur), Street noise (Evelyn), Spilled coffee (Leo), Missing florals (Maya) |
-| 2 | Saturday morning | Pastries of 2004 (Arthur), The leather notebook (Julian) |
-| 3 | Saturday afternoon | Missing towels (Evelyn), Peeling paint (Julian) |
-| 4 | Sunday checkout | Brunch tags (Leo), The Brass Key Finale (Julian) |
+| 2 | Saturday morning | Pastries of 2004 (Arthur), The leather notebook (Julian), Seating chart panic (Maya), The corner table (Arthur) |
+| 3 | Saturday afternoon | Missing towels (Evelyn), Elevator detour (Evelyn), Peeling paint (Julian), Toast without a script (Maya) |
+| 4 | Sunday checkout | Steady hands on brunch (Leo), Brunch tags (Leo), Checkout car swap (Evelyn), The Brass Key Finale (Julian) |
 
 ## Cast
 
@@ -28,8 +28,8 @@ well is the point.
   the almond croissants of 2004.
 - **Evelyn Vance, Suite 402:** stressed executive in town for a make-or-break pitch.
   Responds to calm and respect for her time.
-- **Maya Lin, ballroom:** event planner running a last-minute rehearsal dinner after the
-  original venue flooded. Afraid of letting people down.
+- **Maya Lin, ballroom:** event planner whose original venue flooded. The rehearsal dinner is
+  Friday night and the wedding dinner is Saturday night (Saturday awaits approval). Afraid of letting people down.
 - **Julian Brooks, Room 308:** skeptical travel writer with a leather notebook. In the
   finale he says he writes for The Meridian Review.
 - **Leo, kitchen:** nervous rookie. Drops trays, grows with specific praise.

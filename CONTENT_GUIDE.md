@@ -10,7 +10,7 @@ Output must be valid JSON only: no comments, no trailing commas.
 - 1 to 2 minutes long: 1 or 2 setup lines, choice A, reaction, choice B, reaction, end.
 - Give every choice 3 options: one strong, one flat, one that backfires. (1 or 2 will load, but play thin.) Order doesn't matter, the app shuffles them.
 - Each option leads to its own reaction line. Don't repeat that reaction as the next line; go straight to the next choice, and make sure it makes sense after every reaction.
-- `moodDelta`: 2 strong use of the principle, 1 decent, 0 polite but flat, -1 backfires.
+- `moodDelta`: 1 strong use of the principle, 0 polite but flat, -1 backfires.
 - Every path must reach a node with `"type": "end"`.
 - `expression` changes the guest's face from that line onward.
 - Keep a line under about 120 characters and an option under about 60.
@@ -267,7 +267,7 @@ export interface LineNode {
 
 export interface ChoiceOption {
   text: string;
-  /** Usually -1, 0, +1 or +2. */
+  /** -1, 0 or +1. */
   moodDelta: number;
   next: string;
 }

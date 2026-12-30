@@ -71,6 +71,11 @@
           "text": "Don't drop the next pot.",
           "moodDelta": -1,
           "next": "beat2-reply-2"
+        },
+        {
+          "text": "No worries, I'll let housekeeping know about the aisle.",
+          "moodDelta": 0,
+          "next": "beat2-reply-3"
         }
       ]
     },
@@ -86,6 +91,13 @@
       "speaker": "leo",
       "expression": "annoyed",
       "text": "I won't...",
+      "next": "end"
+    },
+    "beat2-reply-3": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "neutral",
+      "text": "Right, I'll keep an eye on it till they get here.",
       "next": "end"
     },
     "end": {

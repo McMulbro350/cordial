@@ -43,6 +43,7 @@ Drop files into `src/art/custom/`. They take over with no code changes, and a
 | --- | --- |
 | `guests/<guest>-<mood>.png` | Scenes and the Guest Ledger. Moods: `neutral`, `annoyed`, `surprised`, `warm`. |
 | `guests/<guest>-idle.png` | Animated idle: a 1848 x 726 strip of four equal cells. Plays in full for `neutral` and `warm`; other moods without their own art use a plain blink. |
+| `guests/<guest>-<mood>-idle.png` | The same strip format for one mood, such as `arthur-annoyed-idle` |
 | `guests/<guest>-guarded.png` | Optional, Guest Ledger only |
 | `guests/barnaby-<pose>.png` | `neutral`, `surprised`, `warm`, `delighted`, `hero`, `clipboard` |
 | `backdrops/<room>.png` | `lobby`, `breakfast`, `hallway`, `ballroom`, `kitchen`, 4:3 |

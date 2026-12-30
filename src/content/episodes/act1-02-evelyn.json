@@ -71,6 +71,11 @@
           "text": "The elevator is right over there.",
           "moodDelta": 0,
           "next": "beat2-reply-2"
+        },
+        {
+          "text": "If you're that pressed, maybe check in earlier next time.",
+          "moodDelta": -1,
+          "next": "beat2-reply-3"
         }
       ]
     },
@@ -86,6 +91,13 @@
       "speaker": "evelyn",
       "expression": "neutral",
       "text": "Got it.",
+      "next": "end"
+    },
+    "beat2-reply-3": {
+      "type": "line",
+      "speaker": "evelyn",
+      "expression": "annoyed",
+      "text": "Unbelievable. Just hand over the key.",
       "next": "end"
     },
     "end": {

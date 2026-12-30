@@ -1,0 +1,108 @@
+{
+  "id": "act4-03-leo",
+  "act": 4,
+  "order": 1,
+  "title": "Steady hands on brunch",
+  "guest": "leo",
+  "backdrop": "kitchen",
+  "time": "9:10 AM",
+  "minutes": 2,
+  "principle": "praise-improvement",
+  "openingExpression": "surprised",
+  "start": "intro",
+  "nodes": {
+    "intro": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "surprised",
+      "text": "Zero plates slipped on that first pass—wait, is the garnish crooked?",
+      "next": "intro-choice"
+    },
+    "intro-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Your grip is way steadier than Friday.",
+          "moodDelta": 1,
+          "next": "intro-reply-1"
+        },
+        {
+          "text": "You still have a long way to go.",
+          "moodDelta": -1,
+          "next": "intro-reply-2"
+        },
+        {
+          "text": "Yeah, the herbs are a bit off-center.",
+          "moodDelta": 0,
+          "next": "intro-reply-3"
+        }
+      ]
+    },
+    "intro-reply-1": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "warm",
+      "text": "Really? I practiced balancing at home.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-2": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "annoyed",
+      "text": "Great, now my wrist is shaking again.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-3": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "neutral",
+      "text": "I'll nudge them before the next ticket.",
+      "next": "beat2-choice"
+    },
+    "beat2-choice": {
+      "type": "choice",
+      "options": [
+        {
+          "text": "Every tray is cleaner—keep that pace.",
+          "moodDelta": 1,
+          "next": "beat2-reply-1"
+        },
+        {
+          "text": "Don't celebrate until checkout ends.",
+          "moodDelta": -1,
+          "next": "beat2-reply-2"
+        },
+        {
+          "text": "Pass checkouts are on time now.",
+          "moodDelta": 0,
+          "next": "beat2-reply-3"
+        }
+      ]
+    },
+    "beat2-reply-1": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "warm",
+      "text": "Alright—next brunch rack, let's go.",
+      "next": "end"
+    },
+    "beat2-reply-2": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "annoyed",
+      "text": "Right. Back to waiting for a crash.",
+      "next": "end"
+    },
+    "beat2-reply-3": {
+      "type": "line",
+      "speaker": "leo",
+      "expression": "neutral",
+      "text": "Good. I'll keep plating.",
+      "next": "end"
+    },
+    "end": {
+      "type": "end"
+    }
+  },
+  "takeaway": "Spot every small gain in real time and confidence will catch up."
+}

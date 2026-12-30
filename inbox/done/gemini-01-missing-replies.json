@@ -1,0 +1,242 @@
+[
+  {
+    "episode": "act1-01-arthur",
+    "choice": "beat2-choice",
+    "add": [
+      {
+        "text": "Room 214 is being prepped now, Mr. Pendelton.",
+        "moodDelta": 0,
+        "expression": "neutral",
+        "reaction": "Fair enough. Let me know when it's ready."
+      }
+    ]
+  },
+  {
+    "episode": "act1-02-evelyn",
+    "choice": "beat2-choice",
+    "add": [
+      {
+        "text": "If you're that pressed, maybe check in earlier next time.",
+        "moodDelta": -1,
+        "expression": "annoyed",
+        "reaction": "Unbelievable. Just hand over the key."
+      }
+    ]
+  },
+  {
+    "episode": "act1-03-leo",
+    "choice": "beat2-choice",
+    "add": [
+      {
+        "text": "No worries, I'll let housekeeping know about the aisle.",
+        "moodDelta": 0,
+        "expression": "neutral",
+        "reaction": "Right, I'll keep an eye on it till they get here."
+      }
+    ]
+  },
+  {
+    "episode": "act1-04-maya",
+    "choice": "beat2-choice",
+    "add": [
+      {
+        "text": "We have a backup vase set in storage if needed.",
+        "moodDelta": 0,
+        "expression": "neutral",
+        "reaction": "Okay, keep that in mind while I check the seating chart."
+      },
+      {
+        "text": "At least the guests won't notice until they sit down.",
+        "moodDelta": -1,
+        "expression": "annoyed",
+        "reaction": "That's exactly what I'm trying to prevent."
+      }
+    ]
+  },
+  {
+    "episode": "act2-01-arthur",
+    "choice": "intro-choice",
+    "add": [
+      {
+        "text": "Recipes change over the years, though we still bake fresh.",
+        "moodDelta": 0,
+        "expression": "neutral",
+        "reaction": "Suppose they do. Still miss those almonds."
+      }
+    ]
+  },
+  {
+    "episode": "act2-01-arthur",
+    "choice": "beat2-choice",
+    "add": [
+      {
+        "text": "The corner table is usually open around seven.",
+        "moodDelta": 0,
+        "expression": "neutral",
+        "reaction": "Good to know. I'll see how tomorrow looks."
+      },
+      {
+        "text": "We can't really hold tables, it's first-come service.",
+        "moodDelta": -1,
+        "expression": "annoyed",
+        "reaction": "After twenty-two springs, you'd think I knew that."
+      }
+    ]
+  },
+  {
+    "episode": "act2-02-julian",
+    "choice": "intro-choice",
+    "add": [
+      {
+        "text": "Good morning. Hope the tilework is cooperating.",
+        "moodDelta": 0,
+        "expression": "neutral",
+        "reaction": "Mostly. Just a few uneven grout lines."
+      }
+    ]
+  },
+  {
+    "episode": "act2-02-julian",
+    "choice": "beat2-choice",
+    "add": [
+      {
+        "text": "The lobby gets quiet again right after nine.",
+        "moodDelta": 0,
+        "expression": "neutral",
+        "reaction": "I'll probably finish my coffee here first."
+      },
+      {
+        "text": "Most guests don't bother inspecting the railings.",
+        "moodDelta": -1,
+        "expression": "annoyed",
+        "reaction": "Most guests aren't paying attention either."
+      }
+    ]
+  },
+  {
+    "episode": "act3-01-evelyn",
+    "choice": "intro-choice",
+    "add": [
+      {
+        "text": "I'll check the request queue and see where it stalled.",
+        "moodDelta": 0,
+        "expression": "neutral",
+        "reaction": "Please do. My call starts in twenty minutes."
+      }
+    ]
+  },
+  {
+    "episode": "act3-01-evelyn",
+    "choice": "beat2-choice",
+    "add": [
+      {
+        "text": "I'll text you once the linens are at your door.",
+        "moodDelta": 0,
+        "expression": "neutral",
+        "reaction": "Fine. Just make sure it's before the call."
+      },
+      {
+        "text": "You're lucky we even had spares left today.",
+        "moodDelta": -1,
+        "expression": "annoyed",
+        "reaction": "I'm paying for the suite, not a favor."
+      }
+    ]
+  },
+  {
+    "episode": "act3-02-julian",
+    "choice": "intro-choice",
+    "add": [
+      {
+        "text": "Maintenance has it on the list for next quarter.",
+        "moodDelta": 0,
+        "expression": "neutral",
+        "reaction": "Every old hotel has a list like that."
+      }
+    ]
+  },
+  {
+    "episode": "act3-02-julian",
+    "choice": "beat2-choice",
+    "add": [
+      {
+        "text": "Dining room opens at six if you want a seat.",
+        "moodDelta": 0,
+        "expression": "neutral",
+        "reaction": "I'll wander down once I sort these notes."
+      },
+      {
+        "text": "Maybe skip the hallway photos if you're feeling harsh.",
+        "moodDelta": -1,
+        "expression": "annoyed",
+        "reaction": "I photograph what's in front of me."
+      }
+    ]
+  },
+  {
+    "episode": "act4-01-leo",
+    "choice": "intro-choice",
+    "add": [
+      {
+        "text": "Let's print a quick set and slide them on the tray.",
+        "moodDelta": 0,
+        "expression": "neutral",
+        "reaction": "Okay, I'm pulling up the template now."
+      }
+    ]
+  },
+  {
+    "episode": "act4-01-leo",
+    "choice": "beat2-choice",
+    "add": [
+      {
+        "text": "Just double-check the nuts line before it leaves.",
+        "moodDelta": 0,
+        "expression": "neutral",
+        "reaction": "Got it, checking the labels one more time."
+      },
+      {
+        "text": "Try not to slow down the servers on the way out.",
+        "moodDelta": -1,
+        "expression": "annoyed",
+        "reaction": "Yeah, I'm moving as fast as I can."
+      }
+    ]
+  },
+  {
+    "episode": "act4-02-julian",
+    "choice": "intro-choice",
+    "add": [
+      {
+        "text": "Glad you had a comfortable stay with us, Mr. Brooks.",
+        "moodDelta": 0,
+        "expression": "neutral",
+        "reaction": "It was memorable, I'll say that much."
+      },
+      {
+        "text": "Wish we'd known sooner—we'd have polished the brass.",
+        "moodDelta": -1,
+        "expression": "annoyed",
+        "reaction": "That's kind of the whole test, isn't it?"
+      }
+    ]
+  },
+  {
+    "episode": "act4-02-julian",
+    "choice": "beat2-choice",
+    "add": [
+      {
+        "text": "Your receipt is tucked inside the folio.",
+        "moodDelta": 0,
+        "expression": "neutral",
+        "reaction": "Thanks. I'll grab my bag from the stand."
+      },
+      {
+        "text": "Hope the review doesn't dwell on the hallway paint.",
+        "moodDelta": -1,
+        "expression": "annoyed",
+        "reaction": "We'll see what makes the final draft."
+      }
+    ]
+  }
+]

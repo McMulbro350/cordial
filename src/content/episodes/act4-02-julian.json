@@ -1,7 +1,7 @@
 {
   "id": "act4-02-julian",
   "act": 4,
-  "order": 2,
+  "order": 4,
   "title": "The Brass Key Finale",
   "guest": "julian",
   "backdrop": "lobby",
@@ -25,6 +25,16 @@
           "text": "Every guest deserves a warm welcome, critic or not. Thank you for really seeing our team, Julian.",
           "moodDelta": 1,
           "next": "intro-reply-1"
+        },
+        {
+          "text": "Glad you had a comfortable stay with us, Mr. Brooks.",
+          "moodDelta": 0,
+          "next": "intro-reply-2"
+        },
+        {
+          "text": "Wish we'd known sooner—we'd have polished the brass.",
+          "moodDelta": -1,
+          "next": "intro-reply-3"
         }
       ]
     },
@@ -42,6 +52,16 @@
           "text": "Take care, Julian—safe travels home!",
           "moodDelta": 1,
           "next": "beat2-reply-1"
+        },
+        {
+          "text": "Your receipt is tucked inside the folio.",
+          "moodDelta": 0,
+          "next": "beat2-reply-2"
+        },
+        {
+          "text": "Hope the review doesn't dwell on the hallway paint.",
+          "moodDelta": -1,
+          "next": "beat2-reply-3"
         }
       ]
     },
@@ -50,6 +70,34 @@
       "speaker": "julian",
       "expression": "warm",
       "text": "You too.",
+      "next": "end"
+    },
+    "intro-reply-2": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "neutral",
+      "text": "It was memorable, I'll say that much.",
+      "next": "beat2-choice"
+    },
+    "intro-reply-3": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "annoyed",
+      "text": "That's kind of the whole test, isn't it?",
+      "next": "beat2-choice"
+    },
+    "beat2-reply-2": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "neutral",
+      "text": "Thanks. I'll grab my bag from the stand.",
+      "next": "end"
+    },
+    "beat2-reply-3": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "annoyed",
+      "text": "We'll see what makes the final draft.",
       "next": "end"
     },
     "end": {

@@ -30,6 +30,11 @@
           "text": "Are you the mystery critic everyone's whispering about?",
           "moodDelta": -1,
           "next": "intro-reply-2"
+        },
+        {
+          "text": "Good morning. Hope the tilework is cooperating.",
+          "moodDelta": 0,
+          "next": "intro-reply-3"
         }
       ]
     },
@@ -54,6 +59,16 @@
           "text": "There's a tiny 1940s diner two blocks east with original booths if you're hunting local gems.",
           "moodDelta": 1,
           "next": "beat2-reply-1"
+        },
+        {
+          "text": "The lobby gets quiet again right after nine.",
+          "moodDelta": 0,
+          "next": "beat2-reply-2"
+        },
+        {
+          "text": "Most guests don't bother inspecting the railings.",
+          "moodDelta": -1,
+          "next": "beat2-reply-3"
         }
       ]
     },
@@ -62,6 +77,27 @@
       "speaker": "julian",
       "expression": "warm",
       "text": "Now that's a tip worth writing down.",
+      "next": "end"
+    },
+    "intro-reply-3": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "neutral",
+      "text": "Mostly. Just a few uneven grout lines.",
+      "next": "beat2-choice"
+    },
+    "beat2-reply-2": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "neutral",
+      "text": "I'll probably finish my coffee here first.",
+      "next": "end"
+    },
+    "beat2-reply-3": {
+      "type": "line",
+      "speaker": "julian",
+      "expression": "annoyed",
+      "text": "Most guests aren't paying attention either.",
       "next": "end"
     },
     "end": {
